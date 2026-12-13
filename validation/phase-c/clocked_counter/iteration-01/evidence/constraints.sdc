@@ -1,0 +1,5 @@
+create_clock -name loop_clock -period 10 [get_ports CLK]
+set_input_delay 0.1 -clock loop_clock [get_ports {RESET}]
+set_output_delay 0.1 -clock loop_clock [all_outputs]
+set_input_transition 0.05 [all_inputs]
+set_load 0.002 [all_outputs]

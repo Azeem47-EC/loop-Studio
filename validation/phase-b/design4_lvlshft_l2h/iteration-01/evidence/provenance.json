@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "top_cell": "LVLSHFT_L2H",
+  "pdk": "sky130A",
+  "lef_area_um2": 28.7776,
+  "hashes": {
+    "spice": "5f570a84cbe5693a81a2032ed45e3b4f55f98d6941f9c75709f6680d8e934bb4",
+    "gds": "ba3f8d4ce2b3da73248860a1d6f2b80a01f61ff511ef6517383055d8f8286cb0",
+    "oas": "80ca3086ed0126b0e3482150dc672d0f948a6a8d6ecdb107646ea865144d7ea9",
+    "lef": "3adbfa78de3fce94689c4a31a1601edadff4199bf6fafbef7f47358cf3aade8c",
+    "extracted_lvs": "55dfcc8355929ee3f828666508fd4147c02a21bbc9ded5abde6bea0d5a4d3a1c",
+    "extracted_pex": "6dab3ecfce10f6a0bb813f6c98c9d681e999f16fd83eed06e31ee46de867f041",
+    "liberty": "e8c61ec87174935b2098ae304665ff4171d3bba433fec0ccce50bb26474216ad"
+  },
+  "errors": []
+}

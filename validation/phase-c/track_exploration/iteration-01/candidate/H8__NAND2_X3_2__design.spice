@@ -1,0 +1,6 @@
+.subckt NAND2_X3_2 A B Y VGND VPWR
+X0 mid A VGND VGND sky130_fd_pr__nfet_01v8 w=0.65 l=0.15
+X1 Y B mid VGND sky130_fd_pr__nfet_01v8 w=0.65 l=0.15
+X2 Y A VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.90 l=0.15
+X3 Y B VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.90 l=0.15
+.ends NAND2_X3_2

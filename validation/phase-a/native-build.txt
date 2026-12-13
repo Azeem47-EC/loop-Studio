@@ -1,0 +1,2 @@
+   Compiling loop-studio v0.1.0 (/path/to/loop-studio/src-tauri)
+    Finished `dev` profile [unoptimized] target(s) in 7.50s

@@ -1,0 +1,23 @@
+{
+  "run_id": "1292324251244748",
+  "status": "verification_failed",
+  "verified": false,
+  "timing": {
+    "corners": [
+      {
+        "ok": false,
+        "setup_slack_ns": -0.708166156870743,
+        "hold_slack_ns": null,
+        "clocked": false,
+        "view": "tt_25_1v80"
+      },
+      {
+        "ok": false,
+        "setup_slack_ns": -0.6920996194266387,
+        "hold_slack_ns": null,
+        "clocked": false,
+        "view": "tt_100_1v80"
+      }
+    ]
+  }
+}

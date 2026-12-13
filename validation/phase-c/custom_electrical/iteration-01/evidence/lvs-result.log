@@ -1,0 +1,24 @@
+
+Subcircuit summary:
+Circuit 1: LVLSHFT_L2H                     |Circuit 2: LVLSHFT_L2H                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (3)                |sky130_fd_pr__pfet_01v8 (3)                
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: LVLSHFT_L2H                     |Circuit 2: LVLSHFT_L2H                     
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VDDH                                       |VDDH                                       
+VDDL                                       |VDDL                                       
+A                                          |A                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes LVLSHFT_L2H and LVLSHFT_L2H are equivalent.
+Circuits match uniquely.

@@ -1,0 +1,24 @@
+* NGSPICE file created from NAND2_X3_2.ext - technology: sky130A
+
+.subckt NAND2_X3_2 A B Y VGND VPWR
+X0 Y A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X1 Y B a_257_300# VPWR sky130_fd_pr__pfet_01v8 ad=0.4275 pd=2.75 as=0.153 ps=1.24 w=0.9 l=0.15
+X2 VGND B Y VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X3 a_257_300# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.153 pd=1.24 as=0.4275 ps=2.75 w=0.9 l=0.15
+C0 B VPWR 0.020319f
+C1 a_257_300# A 5.71e-19
+C2 Y a_257_300# 0.012521f
+C3 Y A 0.012877f
+C4 B a_257_300# 5.71e-19
+C5 B A 0.07405f
+C6 Y B 0.032815f
+C7 a_257_300# VPWR 0.014496f
+C8 VPWR A 0.024479f
+C9 Y VPWR 0.110957f
+C10 Y VGND 0.339418f
+C11 B VGND 0.144973f
+C12 A VGND 0.149065f
+C13 VPWR VGND 1.01403f
+C14 a_257_300# VGND 5.88e-19
+.ends
+

@@ -1,0 +1,17 @@
+.subckt MAJ3_X1_5 A B C Y VGND VPWR
+* Pull-down for YN = !(AB | C(A|B))
+Xn_a n_ab A VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_b YN B n_ab VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_ca n_or A VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_cb n_or B VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_c YN C n_or VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+* Pull-up for YN
+Xp_a p_ab A VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+Xp_b YN B p_ab VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+Xp_ca p_or A VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+Xp_cb p_or B VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+Xp_c YN C p_or VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+* Output inverter Y = !YN
+Xn_inv Y YN VGND VGND sky130_fd_pr__nfet_01v8 w=0.65 l=0.15
+Xp_inv Y YN VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.95 l=0.15
+.ends MAJ3_X1_5

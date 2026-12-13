@@ -1,0 +1,17 @@
+* NGSPICE file created from MAJ3_X1_5.ext - technology: sky130A
+
+.subckt MAJ3_X1_5 A B C Y VGND VPWR
+X0 a_359_54# C a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X1 a_359_54# B a_261_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X2 a_261_54# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X3 VPWR A a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+X4 Y a_359_54# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X5 VGND A a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X6 Y a_359_54# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.45125 pd=2.85 as=0.45125 ps=2.85 w=0.95 l=0.15
+X7 a_359_54# C a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X8 a_359_54# B a_261_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X9 a_546_54# B VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X10 a_546_320# B VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X11 a_261_320# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+.ends
+

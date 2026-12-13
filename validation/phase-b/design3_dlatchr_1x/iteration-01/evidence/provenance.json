@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "top_cell": "DLATCHR_X1",
+  "pdk": "sky130A",
+  "lef_area_um2": 65.0624,
+  "hashes": {
+    "spice": "479097aaebee068a127ae3a831410350f00a50bd4016a230478acceea07ac797",
+    "gds": "7bf5965127cf1cb0650d43a52c98202e1cf7b5f022e8048cbae20c18d1896464",
+    "oas": "feda0289aad1507744d96ca995cf051bf84ef5b2dd0d4f2e6a1b26af349965c1",
+    "lef": "b3d49e1fe60b37398e45d833ed1f61031608b53351387867ed82621f19c81a6e",
+    "extracted_lvs": "232b9108dd8363e419bf30e4e89b48a4883d0240af73fc70d7ad21d3a2a555ee",
+    "extracted_pex": "e645a2d64922a3d68f36f66356b6eca46c7509f9e9c601d57aceed128f5a2355",
+    "liberty": "37b3f24a5fe29f15e6aca9509a7e265a842d7083a46c33919c748392285b5125"
+  },
+  "errors": []
+}

@@ -1,0 +1,22 @@
+.subckt PE_FMA_CELL_X1_5 A W PIN Y VGND VPWR
+* Stage 1: an = !(A & W)
+Xn_nd0 mid_nd A VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_nd1 an W mid_nd VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_nd0 an A VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+Xp_nd1 an W VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+* Stage 2: aw = !an = (A & W)
+Xn_aw aw an VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_aw aw an VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+* Stage 3: pinb = !PIN
+Xn_pb pinb PIN VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_pb pinb PIN VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+* Stage 4: Y = (A & W) ^ PIN
+Xn_b10 mid_n1 aw VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_b11 Y PIN mid_n1 VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_b20 mid_n2 an VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_b21 Y pinb mid_n2 VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_b10 mid_p1 PIN VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+Xp_b11 Y an mid_p1 VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+Xp_b20 mid_p2 pinb VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+Xp_b21 Y aw mid_p2 VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+.ends PE_FMA_CELL_X1_5

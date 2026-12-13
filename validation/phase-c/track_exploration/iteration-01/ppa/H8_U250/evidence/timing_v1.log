@@ -1,0 +1,41 @@
+OpenROAD 2.0-12381-g01bba3695 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Startpoint: A (input port)
+Endpoint: Y (output port)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v A (in)
+   0.09    0.09 ^ u_cell/Y (NAND2_X3_2)
+   0.00    0.09 ^ Y (out)
+           0.09   data arrival time
+
+   5.00    5.00   max_delay
+   0.00    5.00   output external delay
+           5.00   data required time
+---------------------------------------------------------
+           5.00   data required time
+          -0.09   data arrival time
+---------------------------------------------------------
+           4.91   slack (MET)
+
+
+No paths found.
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Combinational        0.000000e+00 1.801795e-15 9.800000e-12 9.801802e-12 100.0%
+Clock                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                0.000000e+00 1.801795e-15 9.800000e-12 9.801802e-12 100.0%
+                             0.0%         0.0%       100.0%
+LOOP_WNS_MAX=4.908981804443313
+LOOP_WNS_MIN=1.0000000433293989e+39
+LOOP_CLOCKED=0

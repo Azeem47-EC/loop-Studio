@@ -1,0 +1,50 @@
+* Independent verification testbench for NAND2_X3_2 (tt @ 100.0C)
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 100.0
+* NGSPICE file created from NAND2_X3_2.ext - technology: sky130A
+
+.subckt NAND2_X3_2 A B Y VGND VPWR
+X0 a_257_43# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X1 VPWR B Y VPWR sky130_fd_pr__pfet_01v8 ad=0.4275 pd=2.75 as=0.153 ps=1.24 w=0.9 l=0.15
+X2 Y B a_257_43# VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X3 Y A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.153 pd=1.24 as=0.4275 ps=2.75 w=0.9 l=0.15
+C0 a_257_43# VPWR 3.81e-19
+C1 Y B 0.104334f
+C2 A Y 0.046465f
+C3 B VPWR 0.062739f
+C4 A VPWR 0.063625f
+C5 a_257_43# B 4.85e-19
+C6 A a_257_43# 4.85e-19
+C7 Y VPWR 0.148151f
+C8 A B 0.07405f
+C9 a_257_43# Y 0.012153f
+C10 Y VGND 0.256518f
+C11 B VGND 0.163717f
+C12 A VGND 0.207817f
+C13 VPWR VGND 1.00945f
+C14 a_257_43# VGND 0.010657f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 15.2n 0.0 15.2001n 0.0 15.25n 0.0 30.4n 0.0 30.4001n 0.0 30.45n 1.8 45.6n 1.8 45.6001n 1.8 45.65n 1.8 60.8n 1.8)
+V_B in_B rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 15.2n 0.0 15.2001n 0.0 15.25n 1.8 30.4n 1.8 30.4001n 1.8 30.45n 0.0 45.6n 0.0 45.6001n 0.0 45.65n 1.8 60.8n 1.8)
+Xdut in_A in_B out_Y rail_VGND rail_VPWR NAND2_X3_2
+Cload_Y out_Y rail_VGND 10.0f
+.control
+set filetype=ascii
+tran 0.0125n 61.8n
+meas tran chk_0 find v(out_Y) at=15.05n
+meas tran chk_1 find v(out_Y) at=30.25n
+meas tran chk_2 find v(out_Y) at=45.45n
+meas tran chk_3 find v(out_Y) at=60.65n
+meas tran ileak find i(V_VPWR) at=15.05n
+echo "LOOP_MEAS chk_0=$&chk_0"
+echo "LOOP_MEAS chk_1=$&chk_1"
+echo "LOOP_MEAS chk_2=$&chk_2"
+echo "LOOP_MEAS chk_3=$&chk_3"
+echo "LOOP_ILEAK=$&ileak"
+quit
+.endc
+.end

@@ -1,0 +1,166 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * characterization testbench for nand2_x3_2
+
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.05n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                      1.8
+cap_in_a                                   0.9
+cap_out_0_y                                1.8
+cap_in_b                                   0.9
+cap_out_1_y                                1.8
+vac_b#branch                                 0
+vac_a#branch                                 0
+v_b#branch                                   0
+v_a#branch                                   0
+v_vgnd#branch                      6.99588e-12
+v_vpwr#branch                     -6.99602e-12
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  3.776032e-11 targ=  4.112760e-09 trig=  4.075000e-09
+tpd_hl              =  3.211469e-11 targ=  1.057115e-09 trig=  1.025000e-09
+rise_t              =  3.168869e-11 targ=  4.131320e-09 trig=  4.099631e-09
+Using SPARSE 1.3 as Direct Linear Solver
+fall_t              =  2.391726e-11 targ=  1.070138e-09 trig=  1.046220e-09
+idd_avg             =  -1.287319e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.05n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                      1.8
+cap_in_a                                   0.9
+cap_out_0_y                                1.8
+cap_in_b                                   0.9
+cap_out_1_y                                1.8
+vac_b#branch                                 0
+vac_a#branch                                 0
+v_b#branch                                   0
+v_a#branch                                   0
+v_vgnd#branch                      6.99588e-12
+v_vpwr#branch                     -6.99602e-12
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  8.389234e-11 targ=  4.158892e-09 trig=  4.075000e-09
+tpd_hl              =  6.860314e-11 targ=  1.093603e-09 trig=  1.025000e-09
+rise_t              =  9.772616e-11 targ=  4.215342e-09 trig=  4.117616e-09
+Using SPARSE 1.3 as Direct Linear Solver
+fall_t              =  7.029783e-11 targ=  1.131654e-09 trig=  1.061356e-09
+idd_avg             =  -3.753760e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.1n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                      1.8
+cap_in_a                                   0.9
+cap_out_0_y                                1.8
+cap_in_b                                   0.9
+cap_out_1_y                                1.8
+vac_b#branch                                 0
+vac_a#branch                                 0
+v_b#branch                                   0
+v_a#branch                                   0
+v_vgnd#branch                      6.99588e-12
+v_vpwr#branch                     -6.99602e-12
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  4.947693e-11 targ=  4.199477e-09 trig=  4.150000e-09
+tpd_hl              =  4.142121e-11 targ=  1.091421e-09 trig=  1.050000e-09
+rise_t              =  3.649436e-11 targ=  4.218026e-09 trig=  4.181532e-09
+Using SPARSE 1.3 as Direct Linear Solver
+fall_t              =  2.903371e-11 targ=  1.105274e-09 trig=  1.076240e-09
+idd_avg             =  -1.258821e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.1n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                      1.8
+cap_in_a                                   0.9
+cap_out_0_y                                1.8
+cap_in_b                                   0.9
+cap_out_1_y                                1.8
+vac_b#branch                                 0
+vac_a#branch                                 0
+v_b#branch                                   0
+v_a#branch                                   0
+v_vgnd#branch                      6.99588e-12
+v_vpwr#branch                     -6.99602e-12
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  9.514555e-11 targ=  4.245146e-09 trig=  4.150000e-09
+tpd_hl              =  7.879059e-11 targ=  1.128791e-09 trig=  1.050000e-09
+rise_t              =  9.770727e-11 targ=  4.301575e-09 trig=  4.203868e-09
+Using SPARSE 1.3 as Direct Linear Solver
+fall_t              =  7.053745e-11 targ=  1.166833e-09 trig=  1.096295e-09
+idd_avg             =  -3.722797e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 1
+CHAR_CIN pin=A cap_f=1.8557E-15
+CHAR_CIN pin=B cap_f=2.29853E-15
+ngspice-42 done

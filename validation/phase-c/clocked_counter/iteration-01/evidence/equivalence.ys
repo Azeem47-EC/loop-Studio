@@ -1,0 +1,20 @@
+read_verilog -sv /evidence/reference.v
+hierarchy -check -top COUNT4
+proc
+flatten
+opt
+rename COUNT4 gold
+design -stash gold_saved
+read_verilog -sv /candidate/design.v
+hierarchy -check -top COUNT4
+proc
+flatten
+opt
+rename COUNT4 gate
+design -copy-from gold_saved gold
+equiv_make gold gate equiv
+hierarchy -top equiv
+equiv_simple
+equiv_induct -seq 8
+equiv_status -assert
+log LOOP_EQUIV_PASS

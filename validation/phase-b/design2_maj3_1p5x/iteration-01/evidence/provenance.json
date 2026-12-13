@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "top_cell": "MAJ3_X1_5",
+  "pdk": "sky130A",
+  "lef_area_um2": 25.024,
+  "hashes": {
+    "spice": "4b328920505eb3a057e6a9e20633695d9189685fe868ded5a18456f8ad265b91",
+    "gds": "7f6aab2829e351fb220bce50672ad42575286f76c8759a65dfde8a1faccf6961",
+    "oas": "cacd26f405637b31539e097db0fddb7433312b29de3e5f38b311516c50d8ebee",
+    "lef": "056191def24a6766f0a97fc5d3ae8f096ca69ad1f5b149a740384222d459743f",
+    "extracted_lvs": "3de9e29fb068a308ff16d9521898d5205dabc8f46dce50554158e4a45242b23c",
+    "extracted_pex": "58e0c2c1724fe9c09d3bfd76158f4919582f0587c24ed135f4aeb89e5a243df0",
+    "liberty": "34498049f797c2577da34be2d8a54e1076094843e321bf5f0ed2d21ce3508ad8"
+  },
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "pdk": "sky130A",
+  "snapshot": "a519523b0d9bc913a6f87a5eed083597ed9e2e93",
+  "pinned_files_validated": 323,
+  "live": {
+    "id": "f1d9d278adb44e2e",
+    "status": "needs_information",
+    "verified": false,
+    "calls": 1,
+    "tokens": 7223,
+    "reasons": [
+      "boolean_function",
+      "corners",
+      "device_families",
+      "load_ff",
+      "rails",
+      "slew_ns",
+      "state_contract.initial_state",
+      "timing.clock_period_ns",
+      "timing.hold_ns",
+      "timing.setup_ns"
+    ],
+    "error": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "top_cell": "NAND2_X3_2",
+  "pdk": "sky130A",
+  "lef_area_um2": 7.5072,
+  "hashes": {
+    "spice": "455ed43d5c959d70586871e3a399f9fb4bb6ff2261e9eeaa907406f23d34cd33",
+    "gds": "db3cebc83ab258a6bc3a7c91b669cf02376f0a34a26b790ffc93ead1dff2cda0",
+    "oas": "f69cee68cfe18b55b79b97c8dc315ced90a72ff456f807f2e4f446fffd59e193",
+    "lef": "9092f1ea867a5aeccee8e8690d2b758fe815a0b093b63c0e3d8fbc270c1d23df",
+    "extracted_lvs": "21914e255e5db88cdc7c823bdd48289dee40aa7581b7280bf1b849751ee2cc9f",
+    "extracted_pex": "e5a2bcc1f8e2af4af77fa83cbaf8ecb4a920aecf8041da8eec9f66fd5e0a921e",
+    "liberty": "fd8e03f1457a8a9fa83041d72c8ef994b10ef4f765e72e1a5ef3974bcd404c26"
+  },
+  "errors": []
+}

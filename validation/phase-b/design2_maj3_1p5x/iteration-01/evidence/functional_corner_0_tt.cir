@@ -1,0 +1,97 @@
+* Independent verification testbench for MAJ3_X1_5 (tt @ 27.0C)
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27.0
+* NGSPICE file created from MAJ3_X1_5.ext - technology: sky130A
+
+.subckt MAJ3_X1_5 A B C Y VGND VPWR
+X0 a_359_54# C a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X1 a_359_54# B a_261_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X2 a_261_54# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X3 VPWR A a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+X4 Y a_359_54# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X5 VGND A a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X6 Y a_359_54# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.45125 pd=2.85 as=0.45125 ps=2.85 w=0.95 l=0.15
+X7 a_359_54# C a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X8 a_359_54# B a_261_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X9 a_546_54# B VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X10 a_546_320# B VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X11 a_261_320# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+C0 A a_261_54# 0.002133f
+C1 a_546_320# a_546_54# 0.053659f
+C2 VPWR a_546_54# 0.014944f
+C3 A a_546_54# 0.029853f
+C4 a_359_54# a_261_54# 0.002289f
+C5 a_359_54# a_546_54# 0.046551f
+C6 Y C 7.58e-20
+C7 B a_546_320# 0.080937f
+C8 B VPWR 0.063344f
+C9 a_546_54# a_261_54# 0.002227f
+C10 B A 0.373256f
+C11 B a_359_54# 0.106016f
+C12 B a_261_54# 0.001663f
+C13 B a_546_54# 0.113635f
+C14 Y VPWR 0.081607f
+C15 VPWR a_261_320# 0.011173f
+C16 Y A 1.7e-19
+C17 A a_261_320# 0.004689f
+C18 C a_546_320# 0.003984f
+C19 C VPWR 0.017061f
+C20 A C 3.27e-19
+C21 Y a_359_54# 0.064442f
+C22 a_359_54# a_261_320# 0.007726f
+C23 a_359_54# C 0.056688f
+C24 Y a_546_54# 0.001182f
+C25 C a_546_54# 0.003522f
+C26 VPWR a_546_320# 0.260161f
+C27 A a_546_320# 0.064957f
+C28 A VPWR 0.147664f
+C29 B a_261_320# 0.001051f
+C30 B C 0.02101f
+C31 a_359_54# a_546_320# 0.302364f
+C32 a_359_54# VPWR 0.622155f
+C33 a_359_54# A 0.09162f
+C34 VPWR a_261_54# 6.81e-19
+C35 Y VGND 0.134768f
+C36 C VGND 0.152403f
+C37 B VGND 0.390646f
+C38 A VGND 0.388764f
+C39 VPWR VGND 2.98336f
+C40 a_546_54# VGND 0.413694f
+C41 a_261_54# VGND 0.009627f
+C42 a_546_320# VGND 0.028692f
+C43 a_261_320# VGND 0.001188f
+C44 a_359_54# VGND 0.676651f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.7n 0.0 4.7001n 0.0 4.75n 0.0 9.4n 0.0 9.4001n 0.0 9.45n 0.0 14.1n 0.0 14.1001n 0.0 14.15n 0.0 18.8n 0.0 18.8001n 0.0 18.85n 1.8 23.5n 1.8 23.5001n 1.8 23.55n 1.8 28.2n 1.8 28.2001n 1.8 28.25n 1.8 32.9n 1.8 32.9001n 1.8 32.95n 1.8 37.6n 1.8)
+V_B in_B rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.7n 0.0 4.7001n 0.0 4.75n 0.0 9.4n 0.0 9.4001n 0.0 9.45n 1.8 14.1n 1.8 14.1001n 1.8 14.15n 1.8 18.8n 1.8 18.8001n 1.8 18.85n 0.0 23.5n 0.0 23.5001n 0.0 23.55n 0.0 28.2n 0.0 28.2001n 0.0 28.25n 1.8 32.9n 1.8 32.9001n 1.8 32.95n 1.8 37.6n 1.8)
+V_C in_C rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.7n 0.0 4.7001n 0.0 4.75n 1.8 9.4n 1.8 9.4001n 1.8 9.45n 0.0 14.1n 0.0 14.1001n 0.0 14.15n 1.8 18.8n 1.8 18.8001n 1.8 18.85n 0.0 23.5n 0.0 23.5001n 0.0 23.55n 1.8 28.2n 1.8 28.2001n 1.8 28.25n 0.0 32.9n 0.0 32.9001n 0.0 32.95n 1.8 37.6n 1.8)
+Xdut in_A in_B in_C out_Y rail_VGND rail_VPWR MAJ3_X1_5
+Cload_Y out_Y rail_VGND 10.0f
+.control
+set filetype=ascii
+tran 0.0125n 38.6n
+meas tran chk_0 find v(out_Y) at=4.55n
+meas tran chk_1 find v(out_Y) at=9.25n
+meas tran chk_2 find v(out_Y) at=13.95n
+meas tran chk_3 find v(out_Y) at=18.65n
+meas tran chk_4 find v(out_Y) at=23.35n
+meas tran chk_5 find v(out_Y) at=28.05n
+meas tran chk_6 find v(out_Y) at=32.75n
+meas tran chk_7 find v(out_Y) at=37.45n
+meas tran ileak find i(V_VPWR) at=4.55n
+echo "LOOP_MEAS chk_0=$&chk_0"
+echo "LOOP_MEAS chk_1=$&chk_1"
+echo "LOOP_MEAS chk_2=$&chk_2"
+echo "LOOP_MEAS chk_3=$&chk_3"
+echo "LOOP_MEAS chk_4=$&chk_4"
+echo "LOOP_MEAS chk_5=$&chk_5"
+echo "LOOP_MEAS chk_6=$&chk_6"
+echo "LOOP_MEAS chk_7=$&chk_7"
+echo "LOOP_ILEAK=$&ileak"
+quit
+.endc
+.end

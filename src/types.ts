@@ -1,0 +1,16 @@
+export type Stage = 'intake'|'plan'|'workers'|'join'|'tools'|'verify'|'repair'|'answer';
+export type Role = 'planner'|'worker'|'verifier';
+export type AgentBackend = 'code_agent_v2'|'legacy';
+export type DesignPriorities = {area:number;speed:number;power:number};
+export type DesignTargets = DesignPriorities;
+export type RoleConfig = {base_url:string; model:string; fallback_model?:string; key_env:string; provider?:'chat_completions'|'responses'|'anthropic'|'opencode'; json_mode?:'json_object'|'json_schema'|'prompt_json'};
+export type Config = {roles:Record<Role,RoleConfig>; max_iterations:number; max_calls:number; max_tokens:number; min_call_interval_s:number; timeout:number; wall_timeout:number; max_retries:number; workers:number; run_tools:boolean; agent_mode:boolean; agent_backend:AgentBackend; unlimited_agent:boolean; max_agent_steps?:number; image:string; pdk_root:string; pdk:string; profile_path:string};
+export type Gate = {name:string; status:string; detail:string; log?:string};
+export type LayoutPreview = {label:string; png:string; gds?:string|null; data_url:string};
+export type Ppa = {area_um2?:number; delay_s?:number; power_w?:number; slack_s?:number; source?:string};
+export type DrcStep = {iteration:number; drc_count:number|null; lvs_match?:boolean|null};
+export type DiagnosticMetrics = {area_um2?:number|null;delay_ps?:number|null;power_uw?:number|null;slack_ps?:number|null};
+export type Report = {id:string;title:string;status:string;mode:string;engine?:string;summary?:string;created_at:number;finished_at?:number;verified:boolean;tokens?:number;calls?:number;spec?:Record<string,unknown>;spec_hash?:string;parent_run_id?:string;error?:string;reasons?:string[];run_dir?:string;artifacts?:string[];previews?:LayoutPreview[];primary_gds?:string|null;ppa?:Ppa|null;diagnostic_metrics?:DiagnosticMetrics;drc_history?:DrcStep[];targets?:DesignTargets;eco?:{name?:string;worst_slack_ns?:number|null;failing_cells?:string[];summary?:string;error?:string}|null;iterations?:{iteration:number;files?:string[];gates?:Gate[];review?:{summary:string;accepted:boolean;issues:string[]};tool?:string;diagnostic_metrics?:DiagnosticMetrics;result?:{status?:string;drc_count?:number|null;lvs_match?:boolean|null;measurements?:Record<string,number>;best_scale?:number;target_met?:boolean;drc?:{drc_count?:number|null};lvs?:{matched?:boolean};detail?:string}}[]};
+export type LayoutPreviewEvent = {label:string;svg:string;data_url:string;step?:number;drc_count?:number|null};
+export type LoopEvent = {run_id:string;seq:number;time:number;stage:Stage|'usage';status:string;message:string;iteration?:number;worker?:number;role?:Role;demo?:boolean;report?:Report;spec?:Record<string,unknown>;gates?:Gate[];files?:string[];usage?:{total_tokens?:number};tool?:string;tool_result?:{status?:string;drc_count?:number|null;lvs_match?:boolean|null;measurements?:Record<string,number>;best_scale?:number;target_met?:boolean;error?:string;drc?:{drc_count?:number|null};lvs?:{matched?:boolean};detail?:string};layout_preview?:LayoutPreviewEvent;diagnostic_metrics?:DiagnosticMetrics};
+export type Dashboard = {config:Config;history:Report[];data_dir:string;health:{python:string;pdf:boolean;docker:boolean}};

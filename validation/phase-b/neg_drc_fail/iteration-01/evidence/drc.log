@@ -1,0 +1,32 @@
+
+Magic 8.3 revision 486 - Compiled on Sun Jul 14 12:35:56 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/evidence/check.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "NAND2_X3_2".
+Loading DRC CIF style.
+LOOP_DRC_COUNT=1
+DRC_WHY: Metal1 minimum area < 0.083um^2 (met1.6) :: 1
+DRC_BOX: 200 240 210 300
+DRC_WHY: Metal1 width < 0.14um (met1.1) :: 2
+DRC_BOX: 210 290 228 300
+DRC_BOX: 210 240 228 290
+Extracting NAND2_X3_2 into NAND2_X3_2.ext:
+exttospice finished.
+exttospice finished.
+Generating LEF output design.lef for cell NAND2_X3_2:
+Diagnostic:  Write LEF header for cell NAND2_X3_2
+Diagnostic:  Writing LEF output for cell NAND2_X3_2
+Diagnostic:  Scale value is 0.005000

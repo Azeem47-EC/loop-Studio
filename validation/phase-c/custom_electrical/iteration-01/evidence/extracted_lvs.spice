@@ -1,0 +1,11 @@
+* NGSPICE file created from LVLSHFT_L2H.ext - technology: sky130A
+
+.subckt LVLSHFT_L2H VDDL VDDH VGND A Y
+X0 a_257_50# A VDDL VDDL sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X1 a_1085_40# Y VDDH VDDH sky130_fd_pr__pfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X2 a_1085_40# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.323 pd=2.31 as=0.323 ps=2.31 w=0.68 l=0.15
+X3 a_257_50# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X4 Y a_257_50# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.323 pd=2.31 as=0.323 ps=2.31 w=0.68 l=0.15
+X5 Y a_1085_40# VDDH VDDH sky130_fd_pr__pfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+.ends
+

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "intent": "8-track vs 16-track PE_FMA_CELL_X1_5 & MATMUL_2X2_ROW OpenROAD P&R PPA study",
+  "pdk": "sky130A",
+  "top_cell": "MATMUL_PPA_STUDY",
+  "inputs": [
+    "A",
+    "W",
+    "PIN"
+  ],
+  "outputs": [
+    "POUT"
+  ],
+  "rails": [
+    {
+      "name": "VPWR",
+      "domain": "core",
+      "kind": "power",
+      "voltage_v": 1.8,
+      "device_family": "core_1v8",
+      "ground": "VGND",
+      "off_voltage_v": null
+    },
+    {
+      "name": "VGND",
+      "domain": "core",
+      "kind": "ground",
+      "voltage_v": 0.0,
+      "device_family": null,
+      "ground": null,
+      "off_voltage_v": null
+    }
+  ],
+  "device_families": [
+    "core_1v8"
+  ],
+  "vdd": null,
+  "drive_strength": null,
+  "track_height": null,
+  "sequential": false,
+  "boolean_function": null,
+  "spice_subckt": null,
+  "rtl_verilog": null,
+  "state_contract": null,
+  "timing": {
+    "clock_pin": null,
+    "clock_period_ns": null,
+    "clock_edge": null,
+    "setup_ns": null,
+    "hold_ns": null,
+    "max_delay_ns": 1.2,
+    "max_transition_ns": 1.0
+  },
+  "budgets": {
+    "max_area_um2": 55.0,
+    "max_leakage_nw": 50.0,
+    "max_dynamic_power_uw": null
+  },
+  "corners": [
+    {
+      "process": "tt",
+      "temperature_c": 25.0,
+      "rail_voltages": {
+        "VPWR": 1.8,
+        "VGND": 0.0
+      }
+    },
+    {
+      "process": "tt",
+      "temperature_c": 100.0,
+      "rail_voltages": {
+        "VPWR": 1.8,
+        "VGND": 0.0
+      }
+    }
+  ],
+  "slew_ns": [
+    0.05,
+    0.1
+  ],
+  "load_ff": [
+    2.0,
+    10.0
+  ],
+  "spatial_constraints": [],
+  "pnr_config": {
+    "library_name": "sky130_fd_sc_hd",
+    "benchmark_rtl": "module MATMUL_2X2_ROW(\n  input  [1:0] A,\n  input  [1:0] W,\n  input  [3:0] PIN,\n  output [3:0] POUT\n);\n  PE_FMA_CELL_X1_5 u00(.A(A[0]), .W(W[0]), .PIN(PIN[0]), .Y(POUT[0]));\n  PE_FMA_CELL_X1_5 u01(.A(A[0]), .W(W[1]), .PIN(PIN[1]), .Y(POUT[1]));\n  PE_FMA_CELL_X1_5 u10(.A(A[1]), .W(W[0]), .PIN(PIN[2]), .Y(POUT[2]));\n  PE_FMA_CELL_X1_5 u11(.A(A[1]), .W(W[1]), .PIN(PIN[3]), .Y(POUT[3]));\nendmodule\n",
+    "benchmark_top": "MATMUL_2X2_ROW",
+    "sequential": false,
+    "clock_pin": null,
+    "clock_period_ns": null,
+    "max_delay_ns": 5.0,
+    "utilization": 0.25,
+    "core_width_um": 60.0,
+    "core_height_um": 60.0,
+    "utilization_sweep": [
+      0.25,
+      0.45
+    ]
+  },
+  "route": "exploration",
+  "cells": [
+    {
+      "name": "PE_FMA_CELL_X1_5",
+      "intent": "Systolic fused multiply-add bit cell Y = (A & W) ^ PIN",
+      "drive_strength": 1.5,
+      "boolean_function": "(A & W) ^ PIN",
+      "inputs": [
+        "A",
+        "W",
+        "PIN"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "sequential": false,
+      "state_contract": null,
+      "timing": {
+        "clock_pin": null,
+        "clock_period_ns": null,
+        "clock_edge": null,
+        "setup_ns": null,
+        "hold_ns": null,
+        "max_delay_ns": 1.2,
+        "max_transition_ns": 1.0
+      }
+    }
+  ],
+  "track_heights": [
+    8.0,
+    16.0
+  ]
+}

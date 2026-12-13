@@ -1,0 +1,10 @@
+.subckt LVLSHFT_L2H A Y VGND VDDL VDDH
+* Input inverter in VDDL domain: ab = !A
+Xn_inv ab A VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_inv ab A VDDL VDDL sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+* Differential cross-coupled level shifter in VDDH domain:
+Xn_l yb A VGND VGND sky130_fd_pr__nfet_01v8 w=0.68 l=0.15
+Xn_r Y ab VGND VGND sky130_fd_pr__nfet_01v8 w=0.68 l=0.15
+Xp_l yb Y VDDH VDDH sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+Xp_r Y yb VDDH VDDH sky130_fd_pr__pfet_01v8 w=0.42 l=0.15
+.ends LVLSHFT_L2H

@@ -1,0 +1,132 @@
+* Characterization testbench for PE_FMA_CELL_X1_5
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 25.0
+.param tr=0.05n cl=2.0f
+* NGSPICE file created from PE_FMA_CELL_X1_5.ext - technology: sky130A
+
+.subckt PE_FMA_CELL_X1_5 A W PIN Y VGND VPWR
+X0 a_245_343# W a_245_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X1 a_1643_343# a_895_58# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X2 Y a_245_343# a_1269_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X3 a_245_58# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X4 Y a_619_58# a_1643_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X5 a_895_58# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X6 a_1171_58# a_619_58# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X7 a_245_343# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X8 a_619_58# a_245_343# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X9 a_619_58# a_245_343# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X10 a_895_58# PIN VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X11 Y a_895_58# a_1545_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X12 Y PIN a_1171_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X13 a_1545_58# a_245_343# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X14 a_1269_343# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X15 VPWR W a_245_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+C0 a_245_343# W 0.096719f
+C1 a_245_343# a_1269_343# 0.002238f
+C2 a_895_58# a_619_58# 0.191042f
+C3 A VPWR 0.02223f
+C4 W a_895_58# 3.04e-19
+C5 a_895_58# a_1269_343# 1.64e-19
+C6 a_619_58# a_1643_343# 0.007547f
+C7 Y a_619_58# 0.155719f
+C8 VPWR a_619_58# 0.474148f
+C9 PIN a_245_58# 5.07e-19
+C10 W Y 8.26e-22
+C11 Y a_1269_343# 0.00718f
+C12 W VPWR 0.01627f
+C13 VPWR a_1269_343# 0.011974f
+C14 PIN a_1171_58# 0.006322f
+C15 A a_245_58# 3.96e-19
+C16 a_619_58# a_245_58# 9.58e-19
+C17 a_245_343# a_895_58# 0.434037f
+C18 W a_245_58# 3.96e-19
+C19 a_619_58# a_1171_58# 0.001134f
+C20 a_245_343# Y 0.246977f
+C21 a_245_343# VPWR 0.408531f
+C22 a_895_58# a_1643_343# 0.001493f
+C23 Y a_895_58# 0.10653f
+C24 a_895_58# VPWR 0.148599f
+C25 Y a_1643_343# 0.006275f
+C26 VPWR a_1643_343# 0.010977f
+C27 PIN a_1545_58# 4.43e-19
+C28 Y VPWR 0.200043f
+C29 a_245_343# a_245_58# 0.008161f
+C30 A PIN 2e-19
+C31 PIN a_619_58# 0.178069f
+C32 a_895_58# a_1171_58# 0.001926f
+C33 W PIN 2.51e-19
+C34 PIN a_1269_343# 0.001193f
+C35 VPWR a_245_58# 9.88e-20
+C36 Y a_1171_58# 0.002087f
+C37 VPWR a_1171_58# 0.001412f
+C38 A a_619_58# 7.77e-19
+C39 A W 0.087697f
+C40 W a_619_58# 0.001842f
+C41 a_1269_343# a_619_58# 0.006367f
+C42 a_245_343# PIN 0.149742f
+C43 a_245_343# a_1545_58# 6.73e-19
+C44 PIN a_895_58# 0.352315f
+C45 a_895_58# a_1545_58# 0.001841f
+C46 A a_245_343# 0.01809f
+C47 PIN Y 0.07515f
+C48 Y a_1545_58# 0.009415f
+C49 PIN VPWR 0.067476f
+C50 VPWR a_1545_58# 0.001077f
+C51 a_245_343# a_619_58# 0.680535f
+C52 A a_895_58# 2.39e-19
+C53 Y VGND 0.540178f
+C54 PIN VGND 0.539249f
+C55 W VGND 0.127817f
+C56 A VGND 0.158756f
+C57 VPWR VGND 3.02826f
+C58 a_1545_58# VGND 0.007523f
+C59 a_1171_58# VGND 0.00895f
+C60 a_245_58# VGND 0.009611f
+C61 a_1643_343# VGND 7.27e-19
+C62 a_1269_343# VGND 0.001517f
+C63 a_619_58# VGND 0.576653f
+C64 a_895_58# VGND 0.408168f
+C65 a_245_343# VGND 0.656244f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PULSE(0.0 1.8 1n {tr} {tr} 3n 8n)
+V_W in_W rail_VGND DC 1.8
+V_PIN in_PIN rail_VGND DC 0.0
+Xdut in_A in_W in_PIN out_Y rail_VGND rail_VPWR PE_FMA_CELL_X1_5
+Cload_Y out_Y rail_VGND {cl}
+Vac_A cap_in_A rail_VGND DC 0.9 AC 1
+Xcap_A cap_in_A rail_VGND rail_VGND cap_out_0_Y rail_VGND rail_VPWR PE_FMA_CELL_X1_5
+Vac_W cap_in_W rail_VGND DC 0.9 AC 1
+Xcap_W rail_VGND cap_in_W rail_VGND cap_out_1_Y rail_VGND rail_VPWR PE_FMA_CELL_X1_5
+Vac_PIN cap_in_PIN rail_VGND DC 0.9 AC 1
+Xcap_PIN rail_VGND rail_VGND cap_in_PIN cap_out_2_Y rail_VGND rail_VPWR PE_FMA_CELL_X1_5
+.control
+set filetype=ascii
+foreach slew_val 0.05n 0.1n
+  foreach load_val 2.0f 10.0f
+    alterparam tr = $slew_val
+    alterparam cl = $load_val
+    reset
+    echo "CHAR_PT_START slew=$slew_val load=$load_val"
+    tran 0.005n 7n
+    meas tran tpd_lh trig v(in_A) val=0.9 rise=1 targ v(out_Y) val=0.9 rise=1
+    meas tran tpd_hl trig v(in_A) val=0.9 fall=1 targ v(out_Y) val=0.9 fall=1
+    meas tran rise_t trig v(out_Y) val=0.36 rise=1 targ v(out_Y) val=1.44 rise=1
+    meas tran fall_t trig v(out_Y) val=1.44 fall=1 targ v(out_Y) val=0.36 fall=1
+    meas tran idd_avg avg i(V_VPWR) from=0.5n to=6.5n
+    echo "CHAR_PT_END"
+  end
+end
+ac lin 1 1e8 1e8
+let cin_A = -imag(vac_a#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=A cap_f=$&cin_A"
+let cin_W = -imag(vac_w#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=W cap_f=$&cin_W"
+let cin_PIN = -imag(vac_pin#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=PIN cap_f=$&cin_PIN"
+quit
+.endc
+.end

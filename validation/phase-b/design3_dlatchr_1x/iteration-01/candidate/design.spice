@@ -1,0 +1,24 @@
+.subckt DLATCHR_X1 D EN RESET Q VGND VPWR
+* EN_B = !EN
+Xn_enb en_b EN VGND VGND sky130_fd_pr__nfet_01v8 w=0.45 l=0.15
+Xp_enb en_b EN VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+* RESET_B = !RESET
+Xn_rstb rst_b RESET VGND VGND sky130_fd_pr__nfet_01v8 w=0.45 l=0.15
+Xp_rstb rst_b RESET VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.65 l=0.15
+* Input pass gate D -> sn (when EN=1)
+Xn_pg sn EN D VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_pg sn en_b D VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+* qb = !(sn & rst_b)
+Xn_nand1 n_mid sn VGND VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xn_nand2 qb rst_b n_mid VGND sky130_fd_pr__nfet_01v8 w=0.50 l=0.15
+Xp_nand1 qb sn VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+Xp_nand2 qb rst_b VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.70 l=0.15
+* Clocked feedback inverter sn = !qb (active when EN=0, i.e., en_b=1)
+Xn_fb1 n_fb qb VGND VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xn_fb2 sn en_b n_fb VGND sky130_fd_pr__nfet_01v8 w=0.42 l=0.15
+Xp_fb1 p_fb qb VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.55 l=0.15
+Xp_fb2 sn EN p_fb VPWR sky130_fd_pr__pfet_01v8 w=0.55 l=0.15
+* Output inverter Q = !qb
+Xn_out Q qb VGND VGND sky130_fd_pr__nfet_01v8 w=0.65 l=0.15
+Xp_out Q qb VPWR VPWR sky130_fd_pr__pfet_01v8 w=0.95 l=0.15
+.ends DLATCHR_X1

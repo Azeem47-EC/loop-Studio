@@ -1,0 +1,246 @@
+Using SPARSE 1.3 as Direct Linear Solver
+Warning: singular matrix:  check node xcap_b.m1_200_240#
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+
+Note: No compatibility mode selected!
+
+
+Circuit: * characterization testbench for nand2_x3_2
+
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.05n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                   1.8014
+cap_in_a                                   0.9
+cap_out_0_y                            1.80053
+cap_in_b                                   0.9
+cap_out_1_y                            1.80049
+vac_b#branch                      -3.36649e-08
+vac_a#branch                      -2.16305e-08
+v_b#branch                        -2.78254e-08
+v_a#branch                        -4.40351e-08
+v_vgnd#branch                     -4.89352e-07
+v_vpwr#branch                       4.8931e-07
+
+ Reference value :  0.00000e+00Note: Transient op finished successfully
+
+No. of Data Rows : 1420
+tpd_lh              =  4.504871e-11 targ=  4.120049e-09 trig=  4.075000e-09
+tpd_hl              =  3.611389e-11 targ=  1.061114e-09 trig=  1.025000e-09
+rise_t              =  3.794376e-11 targ=  4.140400e-09 trig=  4.102456e-09
+Using SPARSE 1.3 as Direct Linear Solver
+Warning: singular matrix:  check node xcap_b.m1_200_240#
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+fall_t              =  2.348383e-11 targ=  1.074087e-09 trig=  1.050603e-09
+idd_avg             =  -1.564283e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.05n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                  1.79983
+cap_in_a                                   0.9
+cap_out_0_y                            1.80053
+cap_in_b                                   0.9
+cap_out_1_y                            1.80048
+vac_b#branch                      -3.13602e-08
+vac_a#branch                      -1.98002e-08
+v_b#branch                        -8.68624e-10
+v_a#branch                         1.21607e-08
+v_vgnd#branch                      -1.4245e-07
+v_vpwr#branch                      1.42407e-07
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  9.089437e-11 targ=  4.165894e-09 trig=  4.075000e-09
+tpd_hl              =  7.247478e-11 targ=  1.097475e-09 trig=  1.025000e-09
+rise_t              =  1.041741e-10 targ=  4.223988e-09 trig=  4.119814e-09
+Using SPARSE 1.3 as Direct Linear Solver
+Warning: singular matrix:  check node xcap_b.m1_200_240#
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+fall_t              =  7.032480e-11 targ=  1.135558e-09 trig=  1.065233e-09
+idd_avg             =  -4.002567e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.1n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                   1.8014
+cap_in_a                                   0.9
+cap_out_0_y                            1.80053
+cap_in_b                                   0.9
+cap_out_1_y                            1.80049
+vac_b#branch                      -3.36649e-08
+vac_a#branch                      -2.16305e-08
+v_b#branch                        -2.78254e-08
+v_a#branch                        -4.40351e-08
+v_vgnd#branch                     -4.89352e-07
+v_vpwr#branch                       4.8931e-07
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  5.679631e-11 targ=  4.206796e-09 trig=  4.150000e-09
+tpd_hl              =  4.459188e-11 targ=  1.094592e-09 trig=  1.050000e-09
+rise_t              =  4.063515e-11 targ=  4.227043e-09 trig=  4.186408e-09
+Using SPARSE 1.3 as Direct Linear Solver
+Warning: singular matrix:  check node xcap_b.m1_200_240#
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: singular matrix:  check node xcap_a.m1_200_240#
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+fall_t              =  2.618421e-11 targ=  1.107870e-09 trig=  1.081686e-09
+idd_avg             =  -1.538496e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for nand2_x3_2
+
+Circuit: * characterization testbench for nand2_x3_2
+
+CHAR_PT_START slew=0.1n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_b                                       1.8
+out_y                                  1.79983
+cap_in_a                                   0.9
+cap_out_0_y                            1.80053
+cap_in_b                                   0.9
+cap_out_1_y                            1.80048
+vac_b#branch                      -3.13602e-08
+vac_a#branch                      -1.98002e-08
+v_b#branch                        -8.68624e-10
+v_a#branch                         1.21607e-08
+v_vgnd#branch                      -1.4245e-07
+v_vpwr#branch                      1.42407e-07
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 1420
+tpd_lh              =  1.024193e-10 targ=  4.252419e-09 trig=  4.150000e-09
+tpd_hl              =  8.170862e-11 targ=  1.131709e-09 trig=  1.050000e-09
+rise_t              =  1.041840e-10 targ=  4.310523e-09 trig=  4.206339e-09
+Using SPARSE 1.3 as Direct Linear Solver
+fall_t              =  7.043739e-11 targ=  1.169792e-09 trig=  1.099354e-09
+idd_avg             =  -3.981679e-06 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 1
+CHAR_CIN pin=A cap_f=2.30138E-15
+CHAR_CIN pin=B cap_f=1.85616E-15
+ngspice-42 done

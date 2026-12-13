@@ -1,0 +1,25 @@
+
+Subcircuit summary:
+Circuit 1: PE_FMA_CELL_X1_5                |Circuit 2: PE_FMA_CELL_X1_5                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (8)                |sky130_fd_pr__nfet_01v8 (8)                
+sky130_fd_pr__pfet_01v8 (8)                |sky130_fd_pr__pfet_01v8 (8)                
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: PE_FMA_CELL_X1_5                |Circuit 2: PE_FMA_CELL_X1_5                
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+PIN                                        |PIN                                        
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+A                                          |A                                          
+W                                          |W                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes PE_FMA_CELL_X1_5 and PE_FMA_CELL_X1_5 are equivalent.
+Circuits match uniquely.

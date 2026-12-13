@@ -1,0 +1,211 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * characterization testbench for dlatchr_x1
+
+Reset re-loads circuit * characterization testbench for dlatchr_x1
+
+Circuit: * characterization testbench for dlatchr_x1
+
+CHAR_PT_START slew=0.05n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_d                                         0
+in_en                                      1.8
+in_reset                                     0
+out_q                              3.96266e-07
+cap_in_d                                   0.9
+cap_out_0_q                        3.96266e-07
+cap_in_en                                  0.9
+cap_out_1_q                        3.96266e-07
+cap_in_reset                               0.9
+cap_out_2_q                        3.96265e-07
+vac_reset#branch                             0
+vac_en#branch                                0
+vac_d#branch                      -4.17496e-14
+v_reset#branch                               0
+v_en#branch                                  0
+v_d#branch                         9.82105e-12
+v_vgnd#branch                      2.27567e-05
+v_vpwr#branch                     -2.27567e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.47250e-09 Reference value :  5.35250e-09
+No. of Data Rows : 1426
+tpd_lh              =  1.557111e-10 targ=  1.180711e-09 trig=  1.025000e-09
+ meas tran tpd_hl trig v(in_d) val=0.9 fall=1 targ v(out_q) val=0.9 fall=1 failed!
+
+
+Error: measure  tpd_hl  trig(TARG) : out of interval
+
+Error: measure  fall_t  trig(TRIG) : out of interval
+rise_t              =  3.830796e-11 targ=  1.200509e-09 trig=  1.162201e-09
+Using SPARSE 1.3 as Direct Linear Solver
+ meas tran fall_t trig v(out_q) val=1.44 fall=1 targ v(out_q) val=0.36 fall=1 failed!
+
+idd_avg             =  -2.574630e-05 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for dlatchr_x1
+
+Circuit: * characterization testbench for dlatchr_x1
+
+CHAR_PT_START slew=0.05n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_d                                         0
+in_en                                      1.8
+in_reset                                     0
+out_q                              3.96266e-07
+cap_in_d                                   0.9
+cap_out_0_q                        3.96266e-07
+cap_in_en                                  0.9
+cap_out_1_q                        3.96266e-07
+cap_in_reset                               0.9
+cap_out_2_q                        3.96265e-07
+vac_reset#branch                             0
+vac_en#branch                                0
+vac_d#branch                      -4.17496e-14
+v_reset#branch                               0
+v_en#branch                                  0
+v_d#branch                         9.82105e-12
+v_vgnd#branch                      2.27567e-05
+v_vpwr#branch                     -2.27567e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.85250e-09 Reference value :  4.27750e-09 Reference value :  6.56250e-09
+Error: measure  tpd_hl  trig(TARG) : out of interval
+
+Error: measure  fall_t  trig(TRIG) : out of interval
+
+No. of Data Rows : 1426
+tpd_lh              =  2.035036e-10 targ=  1.228504e-09 trig=  1.025000e-09
+ meas tran tpd_hl trig v(in_d) val=0.9 fall=1 targ v(out_q) val=0.9 fall=1 failed!
+
+rise_t              =  9.537296e-11 targ=  1.281692e-09 trig=  1.186319e-09
+Using SPARSE 1.3 as Direct Linear Solver
+ meas tran fall_t trig v(out_q) val=1.44 fall=1 targ v(out_q) val=0.36 fall=1 failed!
+
+idd_avg             =  -2.817058e-05 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for dlatchr_x1
+
+Circuit: * characterization testbench for dlatchr_x1
+
+CHAR_PT_START slew=0.1n load=2.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_d                                         0
+in_en                                      1.8
+in_reset                                     0
+out_q                              3.96266e-07
+cap_in_d                                   0.9
+cap_out_0_q                        3.96266e-07
+cap_in_en                                  0.9
+cap_out_1_q                        3.96266e-07
+cap_in_reset                               0.9
+cap_out_2_q                        3.96265e-07
+vac_reset#branch                             0
+vac_en#branch                                0
+vac_d#branch                      -4.17496e-14
+v_reset#branch                               0
+v_en#branch                                  0
+v_d#branch                         9.82105e-12
+v_vgnd#branch                      2.27567e-05
+v_vpwr#branch                     -2.27567e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.67750e-09 Reference value :  5.58750e-09
+No. of Data Rows : 1426
+tpd_lh              =  1.649359e-10 targ=  1.214936e-09 trig=  1.050000e-09
+ meas tran tpd_hl trig v(in_d) val=0.9 fall=1 targ v(out_q) val=0.9 fall=1 failed!
+
+
+Error: measure  tpd_hl  trig(TARG) : out of interval
+rise_t              =  3.837875e-11 targ=  1.234743e-09 trig=  1.196364e-09
+
+Error: measure  fall_t  trig(TRIG) : out of interval
+Using SPARSE 1.3 as Direct Linear Solver
+ meas tran fall_t trig v(out_q) val=1.44 fall=1 targ v(out_q) val=0.36 fall=1 failed!
+
+idd_avg             =  -2.571488e-05 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Reset re-loads circuit * characterization testbench for dlatchr_x1
+
+Circuit: * characterization testbench for dlatchr_x1
+
+CHAR_PT_START slew=0.1n load=10.0f
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_d                                         0
+in_en                                      1.8
+in_reset                                     0
+out_q                              3.96266e-07
+cap_in_d                                   0.9
+cap_out_0_q                        3.96266e-07
+cap_in_en                                  0.9
+cap_out_1_q                        3.96266e-07
+cap_in_reset                               0.9
+cap_out_2_q                        3.96265e-07
+vac_reset#branch                             0
+vac_en#branch                                0
+vac_d#branch                      -4.17496e-14
+v_reset#branch                               0
+v_en#branch                                  0
+v_d#branch                         9.82105e-12
+v_vgnd#branch                      2.27567e-05
+v_vpwr#branch                     -2.27567e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.98250e-09 Reference value :  6.24750e-09
+No. of Data Rows : 1426
+tpd_lh              =  2.127198e-10 targ=  1.262720e-09 trig=  1.050000e-09
+ meas tran tpd_hl trig v(in_d) val=0.9 fall=1 targ v(out_q) val=0.9 fall=1 failed!
+
+rise_t              =  9.540900e-11 targ=  1.315933e-09 trig=  1.220524e-09
+
+Error: measure  tpd_hl  trig(TARG) : out of interval
+
+Error: measure  fall_t  trig(TRIG) : out of interval
+Using SPARSE 1.3 as Direct Linear Solver
+ meas tran fall_t trig v(out_q) val=1.44 fall=1 targ v(out_q) val=0.36 fall=1 failed!
+
+idd_avg             =  -2.813868e-05 from=  5.000000e-10 to=  6.502500e-09
+CHAR_PT_END
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+No. of Data Rows : 1
+CHAR_CIN pin=D cap_f=1.73057E-15
+CHAR_CIN pin=EN cap_f=9.37477E-15
+CHAR_CIN pin=RESET cap_f=3.20841E-15
+ngspice-42 done

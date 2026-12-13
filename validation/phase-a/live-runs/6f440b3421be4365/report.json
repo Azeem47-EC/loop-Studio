@@ -1,0 +1,14 @@
+{
+  "id": "6f440b3421be4365",
+  "title": "Design a novel cell named ARC_MEMORY_X2_5 with drive strength 2.5 and a rising-e",
+  "prompt": "Design a novel cell named ARC_MEMORY_X2_5 with drive strength 2.5 and a rising-edge state bit Q that captures D on CLK. Reset, power rails, clock period, setup/hold limits, load, slew and PVT were intentionally not specified. Preserve these missing inputs; do not choose defaults. Use sky130A. Return needs_information through the normal intake flow.",
+  "created_at": 1796569837.3053436,
+  "status": "error",
+  "mode": "live",
+  "iterations": [],
+  "verified": false,
+  "error": "Provider transport failed or returned invalid JSON",
+  "calls": 1,
+  "tokens": 0,
+  "finished_at": 1796569837.6990764
+}

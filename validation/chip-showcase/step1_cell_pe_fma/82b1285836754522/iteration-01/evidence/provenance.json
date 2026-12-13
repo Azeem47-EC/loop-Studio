@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "top_cell": "PE_FMA_CELL_X1_5",
+  "pdk": "sky130A",
+  "lef_area_um2": 26.2752,
+  "hashes": {
+    "spice": "43587af9b59ab6c200bdd0de7d737d3d0e71ea35b0815f9d66a66661c8272bc3",
+    "gds": "34dcf2c359dc9c9189c43c5b9c49d1db84001dd56d6de53279eaeecb3f2e15fa",
+    "oas": "3b4155c8f730a90f423210866bfc775149b2292501a27f1fbc9ce977550c2ff7",
+    "lef": "8dfbc933db1eec6cabb2b42441dd7d207d818cb5b62b6bf3546c1955478b65c8",
+    "extracted_lvs": "2f8293cde71ff3cf32ce862ee41e997276c7e21b674f7a7d5bd30b184ddc58ee",
+    "extracted_pex": "daf7c557ee236b7eb2a76b4bdd27a7a79dce69c142744c98d2d568525f25f51f",
+    "liberty": "70b10d7582e65a724391dd48f1b514f6b22dbb08401d84c0d10aa5d91260fdcc"
+  },
+  "errors": []
+}

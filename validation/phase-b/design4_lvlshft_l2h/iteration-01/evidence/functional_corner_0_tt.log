@@ -1,0 +1,34 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * independent verification testbench for lvlshft_l2h (tt @ 27.0c)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vddl                                  1.2
+rail_vddh                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+out_y                              3.22244e-08
+v_a#branch                                   0
+v_vgnd#branch                       1.9477e-11
+v_vddh#branch                     -1.82166e-11
+v_vddl#branch                     -1.26044e-12
+
+ Reference value :  0.00000e+00
+No. of Data Rows : 762
+chk_0               =  3.222445e-08
+chk_1               =  1.800000e+00
+ileak               =  -1.260434e-12
+LOOP_MEAS chk_0=3.22245E-08
+LOOP_MEAS chk_1=1.8
+LOOP_ILEAK=-1.26043E-12
+ngspice-42 done

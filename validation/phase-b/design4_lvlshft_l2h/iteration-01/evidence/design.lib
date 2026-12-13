@@ -1,0 +1,76 @@
+library(LVLSHFT_L2H_lib) {
+  delay_model : table_lookup ;
+  time_unit : "1ns" ;
+  voltage_unit : "1V" ;
+  current_unit : "1uA" ;
+  leakage_power_unit : "1nW" ;
+  capacitive_load_unit (1, pf) ;
+  nom_process : 1.0 ;
+  nom_temperature : 27.0 ;
+  nom_voltage : 1.2000 ;
+  slew_lower_threshold_pct_rise : 20.0 ;
+  slew_upper_threshold_pct_rise : 80.0 ;
+  slew_lower_threshold_pct_fall : 20.0 ;
+  slew_upper_threshold_pct_fall : 80.0 ;
+  input_threshold_pct_rise : 50.0 ;
+  input_threshold_pct_fall : 50.0 ;
+  output_threshold_pct_rise : 50.0 ;
+  output_threshold_pct_fall : 50.0 ;
+  voltage_map(VDDL, 1.2000) ;
+  voltage_map(VDDH, 1.8000) ;
+  voltage_map(VGND, 0.0000) ;
+  lu_table_template(delay_template_2x2) {
+    variable_1 : input_net_transition ;
+    variable_2 : total_output_net_capacitance ;
+    index_1 ("0.050000, 0.100000") ;
+    index_2 ("0.002000, 0.010000") ;
+  }
+  cell(LVLSHFT_L2H) {
+    area : 28.777600 ;
+    cell_leakage_power : 0.0015 ;
+
+    pg_pin(VDDL) {
+      voltage_name : VDDL ;
+      pg_type : primary_power ;
+    }
+    pg_pin(VDDH) {
+      voltage_name : VDDH ;
+      pg_type : primary_power ;
+    }
+    pg_pin(VGND) {
+      voltage_name : VGND ;
+      pg_type : primary_ground ;
+    }
+    pin(A) {
+      direction : input ;
+      capacitance : 0.003387 ;
+      related_power_pin : VDDL ;
+      related_ground_pin : VGND ;
+    }
+    pin(Y) {
+      direction : output ;
+      related_power_pin : VDDL ;
+      related_ground_pin : VGND ;
+      timing() {
+        related_pin : "A" ;
+        timing_sense : positive_unate ;
+        cell_rise(delay_template_2x2) {
+          values("0.197047, 0.305869", \
+          "0.215406, 0.323711");
+        }
+        cell_fall(delay_template_2x2) {
+          values("0.294831, 0.415739", \
+          "0.306775, 0.426342");
+        }
+        rise_transition(delay_template_2x2) {
+          values("0.089940, 0.228501", \
+          "0.089895, 0.228515");
+        }
+        fall_transition(delay_template_2x2) {
+          values("0.236059, 0.379822", \
+          "0.231744, 0.374113");
+        }
+      }
+    }
+  }
+}

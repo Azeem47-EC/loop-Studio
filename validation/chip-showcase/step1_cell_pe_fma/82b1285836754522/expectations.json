@@ -1,0 +1,114 @@
+{
+  "source": "validated_spec",
+  "spec_hash": "922c8086dce3bf1a2ac29c56603e51aef93c2a0e946d8f15f5a43edb961a80ec",
+  "clock": {
+    "clock_pin": null,
+    "clock_period_ns": null,
+    "clock_edge": null,
+    "setup_ns": null,
+    "hold_ns": null,
+    "max_delay_ns": 1.2,
+    "max_transition_ns": 1.0
+  },
+  "state_contract": null,
+  "mode": "exhaustive",
+  "rows": [
+    {
+      "inputs": {
+        "A": 0,
+        "W": 0,
+        "PIN": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 0
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 0,
+        "W": 0,
+        "PIN": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 0,
+        "W": 1,
+        "PIN": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 0
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 0,
+        "W": 1,
+        "PIN": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "W": 0,
+        "PIN": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 0
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "W": 0,
+        "PIN": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "W": 1,
+        "PIN": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "W": 1,
+        "PIN": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 0
+      },
+      "next_state": {}
+    }
+  ],
+  "symbolic": null
+}

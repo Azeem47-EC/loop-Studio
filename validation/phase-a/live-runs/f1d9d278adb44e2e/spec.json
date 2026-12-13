@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "intent": "Design a novel cell named ARC_MEMORY_X2_5 with drive strength 2.5 and a rising-edge state bit Q that captures D on CLK.",
+  "pdk": "sky130A",
+  "top_cell": "ARC_MEMORY_X2_5",
+  "inputs": [
+    "D",
+    "CLK"
+  ],
+  "outputs": [
+    "Q"
+  ],
+  "rails": [],
+  "device_families": [],
+  "vdd": null,
+  "drive_strength": 2.5,
+  "track_height": null,
+  "sequential": true,
+  "boolean_function": null,
+  "spice_subckt": null,
+  "rtl_verilog": null,
+  "state_contract": {
+    "next_state": {
+      "Q": "D"
+    },
+    "initial_state": {},
+    "resets": [],
+    "kind": "edge",
+    "enable": null
+  },
+  "timing": {
+    "clock_pin": "CLK",
+    "clock_period_ns": null,
+    "clock_edge": "rising",
+    "setup_ns": null,
+    "hold_ns": null,
+    "max_delay_ns": null,
+    "max_transition_ns": null
+  },
+  "budgets": {
+    "max_area_um2": null,
+    "max_leakage_nw": null,
+    "max_dynamic_power_uw": null
+  },
+  "corners": [],
+  "slew_ns": [],
+  "load_ff": [],
+  "spatial_constraints": [],
+  "pnr_config": {
+    "benchmark_rtl": null,
+    "benchmark_top": null,
+    "sequential": null,
+    "clock_pin": null,
+    "clock_period_ns": null,
+    "max_delay_ns": null,
+    "utilization": null,
+    "core_width_um": null,
+    "core_height_um": null,
+    "utilization_sweep": []
+  },
+  "route": "cell"
+}

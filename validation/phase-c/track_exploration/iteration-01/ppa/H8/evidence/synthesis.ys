@@ -1,0 +1,9 @@
+read_liberty -lib /pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty -lib /evidence/NAND2_X3_2.lib
+read_verilog -sv /evidence/benchmark.v
+hierarchy -check -top BENCH
+synth -top BENCH -noabc
+dfflibmap -liberty /pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty /pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+check -assert
+write_verilog -noattr -noexpr /evidence/mapped.v

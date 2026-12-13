@@ -1,0 +1,43 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // OpenCode free Console models only. No Ollama, no local model, no API key in Loop Studio.
+  // Sign in once with: opencode -> /connect -> OpenCode
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "enabled_providers": ["opencode"],
+
+  // Restrict the OpenCode picker to free-tier models so paid models cannot be selected.
+  "provider": {
+    "opencode": {
+      "whitelist": [
+        "deepseek-v4.1-flash-free",
+        "mimo-v2.6-flash-free",
+        "nemotron-3.5-lightning-free",
+        "nemotron-3.5-super-vl-free",
+        "hy4-flash-free",
+        "flint-40b-free",
+        "iceman-free",
+        "seaglass-alpha-free",
+        "subq-savant-1.4-free",
+        "muse-ember-1.1-free"
+      ]
+    }
+  },
+
+  // Text-only agent used by Loop Studio when provider is "opencode".
+  "agent": {
+    "loop-responder": {
+      "description": "Answer a single design prompt with text only; no tools, no file edits.",
+      "mode": "primary",
+      "prompt": "You are a text-only design engine. Return exactly the requested structured response. Never call tools, never edit files, never browse, and never explain your reasoning.",
+      "permission": {
+        "bash": "deny",
+        "edit": "deny",
+        "task": "deny",
+        "webfetch": "deny",
+        "websearch": "deny",
+        "external_directory": "deny"
+      }
+    }
+  }
+}

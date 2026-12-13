@@ -1,0 +1,90 @@
+{
+  "gates": {
+    "layout": {
+      "status": "passed",
+      "detail": ""
+    },
+    "drc": {
+      "status": "passed",
+      "detail": "DRC=0; LEF size=10.58x2.72um; extracted 6 devices"
+    },
+    "lvs": {
+      "status": "passed",
+      "detail": "Circuits match uniquely (6 devices, 7 nets, pins matched)"
+    },
+    "electrical": {
+      "status": "passed",
+      "detail": "{\"ok\": true, \"issues\": [], \"rail_envelope_v\": 1.8, \"netlists\": {\"candidate\": {\"transistors\": 6, \"p_bulk_rails\": [\"VDDH\", \"VDDL\"]}, \"extracted\": {\"transistors\": 6, \"p_bulk_rails\": [\"VDDH\", \"VDDL\"]}}, \"scope\": \"conservative supply-envelope and well/bulk contract; ngspice checks outputs at operating scenarios\"}"
+    },
+    "functional": {
+      "status": "passed",
+      "detail": "{\n  \"scenarios\": [\n    {\n      \"ok\": true,\n      \"checks_total\": 2,\n      \"checks_passed\": 2,\n      \"leakage_nw\": 0.0015,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt_s0_l0\"\n    },\n    {\n      \"ok\": true,\n      \"checks_total\": 2,\n      \"checks_passed\": 2,\n      \"leakage_nw\": 0.0015,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt_s0_l1\"\n    },\n    {\n      \"ok\": true,\n      \"checks_tot"
+    },
+    "characterization": {
+      "status": "passed",
+      "detail": "{\n  \"worst_delay_ns\": 0.42634,\n  \"worst_transition_ns\": 0.37982,\n  \"worst_dynamic_power_uw\": 1.36675,\n  \"input_caps_ff\": {\n    \"A\": 3.3868\n  },\n  \"budget_errors\": [],\n  \"liberty_read_status\": \"passed\",\n  \"provenance\": {\n    \"ok\": true,\n    \"top_cell\": \"LVLSHFT_L2H\",\n    \"pdk\": \"sky130A\",\n    \"lef_area_um2\": 28.7776,\n    \"hashes\": {\n      \"spice\": \"5f570a84cbe5693a81a2032ed45e3b4f55f98d6941f9c75709"
+    }
+  },
+  "negative_unreviewed_model": {
+    "ok": false,
+    "issues": [
+      "candidate Xn_inv: unreviewed device model unreviewed_nfet",
+      "candidate Xn_l: unreviewed device model unreviewed_nfet",
+      "candidate Xn_r: unreviewed device model unreviewed_nfet"
+    ],
+    "rail_envelope_v": 1.8,
+    "netlists": {
+      "candidate": {
+        "transistors": 6,
+        "p_bulk_rails": [
+          "VDDH",
+          "VDDL"
+        ]
+      },
+      "extracted": {
+        "transistors": 6,
+        "p_bulk_rails": [
+          "VDDH",
+          "VDDL"
+        ]
+      }
+    },
+    "scope": "conservative supply-envelope and well/bulk contract; ngspice checks outputs at operating scenarios"
+  },
+  "negative_oxide_stress": {
+    "ok": false,
+    "issues": [
+      "candidate Xn_inv: 5 V rail envelope exceeds core_1v8 stress limit",
+      "candidate Xp_inv: 5 V rail envelope exceeds core_1v8 stress limit",
+      "candidate Xn_l: 5 V rail envelope exceeds core_1v8 stress limit",
+      "candidate Xn_r: 5 V rail envelope exceeds core_1v8 stress limit",
+      "candidate Xp_l: 5 V rail envelope exceeds core_1v8 stress limit",
+      "candidate Xp_r: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X0: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X1: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X2: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X3: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X4: 5 V rail envelope exceeds core_1v8 stress limit",
+      "extracted X5: 5 V rail envelope exceeds core_1v8 stress limit"
+    ],
+    "rail_envelope_v": 5.0,
+    "netlists": {
+      "candidate": {
+        "transistors": 6,
+        "p_bulk_rails": [
+          "VDDH",
+          "VDDL"
+        ]
+      },
+      "extracted": {
+        "transistors": 6,
+        "p_bulk_rails": [
+          "VDDH",
+          "VDDL"
+        ]
+      }
+    },
+    "scope": "conservative supply-envelope and well/bulk contract; ngspice checks outputs at operating scenarios"
+  },
+  "missing_pdk_fails_closed": true
+}

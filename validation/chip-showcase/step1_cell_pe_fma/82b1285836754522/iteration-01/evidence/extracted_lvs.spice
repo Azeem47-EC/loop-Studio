@@ -1,0 +1,21 @@
+* NGSPICE file created from PE_FMA_CELL_X1_5.ext - technology: sky130A
+
+.subckt PE_FMA_CELL_X1_5 A W PIN Y VGND VPWR
+X0 a_245_343# W a_245_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X1 a_1643_343# a_895_58# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X2 Y a_245_343# a_1269_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X3 a_245_58# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X4 Y a_619_58# a_1643_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X5 a_895_58# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X6 a_1171_58# a_619_58# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X7 a_245_343# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X8 a_619_58# a_245_343# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X9 a_619_58# a_245_343# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X10 a_895_58# PIN VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X11 Y a_895_58# a_1545_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X12 Y PIN a_1171_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X13 a_1545_58# a_245_343# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X14 a_1269_343# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X15 VPWR W a_245_343# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+.ends
+

@@ -1,0 +1,37 @@
+{
+  "roles": {
+    "planner": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-3.5-flash-lite",
+      "key_env": "GEMINI_API_KEY",
+      "provider": "gemini",
+      "json_mode": "json_schema"
+    },
+    "worker": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-3.5-flash-lite",
+      "key_env": "GEMINI_API_KEY",
+      "provider": "gemini",
+      "json_mode": "json_schema"
+    },
+    "verifier": {
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-3.5-flash-lite",
+      "key_env": "GEMINI_API_KEY",
+      "provider": "gemini",
+      "json_mode": "json_schema"
+    }
+  },
+  "max_iterations": 1,
+  "max_calls": 3,
+  "max_tokens": 4096,
+  "timeout": 60,
+  "wall_timeout": 120,
+  "max_retries": 0,
+  "workers": 1,
+  "run_tools": false,
+  "image": "ghcr.io/zesun33/asic:configured",
+  "pdk_root": "/path/to/pdk/volare/sky130/versions/a519523b0d9bc913a6f87a5eed083597ed9e2e93",
+  "pdk": "sky130A",
+  "profile_path": ""
+}

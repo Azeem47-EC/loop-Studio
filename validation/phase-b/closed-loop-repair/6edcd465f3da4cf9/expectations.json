@@ -1,0 +1,62 @@
+{
+  "source": "validated_spec",
+  "spec_hash": "6d179376f1a590c494fb3b07a0b3682c8e3cc58f1c5bdd5c4e29cd34d7d89881",
+  "clock": {
+    "clock_pin": null,
+    "clock_period_ns": null,
+    "clock_edge": null,
+    "setup_ns": null,
+    "hold_ns": null,
+    "max_delay_ns": 1.0,
+    "max_transition_ns": 1.0
+  },
+  "state_contract": null,
+  "mode": "exhaustive",
+  "rows": [
+    {
+      "inputs": {
+        "A": 0,
+        "B": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 0,
+        "B": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "B": 0
+      },
+      "state": {},
+      "outputs": {
+        "Y": 1
+      },
+      "next_state": {}
+    },
+    {
+      "inputs": {
+        "A": 1,
+        "B": 1
+      },
+      "state": {},
+      "outputs": {
+        "Y": 0
+      },
+      "next_state": {}
+    }
+  ],
+  "symbolic": null
+}

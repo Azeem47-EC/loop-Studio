@@ -1,0 +1,84 @@
+library(PE_FMA_CELL_X1_5_lib) {
+  delay_model : table_lookup ;
+  time_unit : "1ns" ;
+  voltage_unit : "1V" ;
+  current_unit : "1uA" ;
+  leakage_power_unit : "1nW" ;
+  capacitive_load_unit (1, pf) ;
+  nom_process : 1.0 ;
+  nom_temperature : 25.0 ;
+  nom_voltage : 1.8000 ;
+  slew_lower_threshold_pct_rise : 20.0 ;
+  slew_upper_threshold_pct_rise : 80.0 ;
+  slew_lower_threshold_pct_fall : 20.0 ;
+  slew_upper_threshold_pct_fall : 80.0 ;
+  input_threshold_pct_rise : 50.0 ;
+  input_threshold_pct_fall : 50.0 ;
+  output_threshold_pct_rise : 50.0 ;
+  output_threshold_pct_fall : 50.0 ;
+  voltage_map(VPWR, 1.8000) ;
+  voltage_map(VGND, 0.0000) ;
+  lu_table_template(delay_template_2x2) {
+    variable_1 : input_net_transition ;
+    variable_2 : total_output_net_capacitance ;
+    index_1 ("0.050000, 0.100000") ;
+    index_2 ("0.002000, 0.010000") ;
+  }
+  cell(PE_FMA_CELL_X1_5) {
+    area : 26.275200 ;
+    cell_leakage_power : 1.6349 ;
+
+    pg_pin(VPWR) {
+      voltage_name : VPWR ;
+      pg_type : primary_power ;
+    }
+    pg_pin(VGND) {
+      voltage_name : VGND ;
+      pg_type : primary_ground ;
+    }
+    pin(A) {
+      direction : input ;
+      capacitance : 0.001801 ;
+      related_power_pin : VPWR ;
+      related_ground_pin : VGND ;
+    }
+    pin(W) {
+      direction : input ;
+      capacitance : 0.0015 ;
+      related_power_pin : VPWR ;
+      related_ground_pin : VGND ;
+    }
+    pin(PIN) {
+      direction : input ;
+      capacitance : 0.007519 ;
+      related_power_pin : VPWR ;
+      related_ground_pin : VGND ;
+    }
+    pin(Y) {
+      direction : output ;
+      related_power_pin : VPWR ;
+      related_ground_pin : VGND ;
+      function : "( A & W ) ^ PIN" ;
+      timing() {
+        related_pin : "A" ;
+        timing_sense : positive_unate ;
+        cell_rise(delay_template_2x2) {
+          values("0.192184, 0.320622", \
+          "0.201033, 0.329466");
+        }
+        cell_fall(delay_template_2x2) {
+          values("0.145733, 0.198069", \
+          "0.157794, 0.210155");
+        }
+        rise_transition(delay_template_2x2) {
+          values("0.137364, 0.313928", \
+          "0.137383, 0.313926");
+        }
+        fall_transition(delay_template_2x2) {
+          values("0.053536, 0.115760", \
+          "0.053515, 0.115748");
+        }
+      }
+    }
+  }
+}

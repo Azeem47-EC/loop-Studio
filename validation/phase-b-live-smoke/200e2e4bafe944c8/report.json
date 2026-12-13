@@ -1,0 +1,106 @@
+{
+  "id": "200e2e4bafe944c8",
+  "title": "Design standard cell INVX2_5 in sky130A (route=cell, track_height=8, sequential=",
+  "prompt": "Design standard cell INVX2_5 in sky130A (route=cell, track_height=8, sequential=false, top_cell=INVX2_5, inputs=[A], outputs=[Y], boolean_function=\"!A\", drive_strength=2.5, rails=[VPWR (core, power, 1.8V, core_1v8, ground=VGND), VGND (core, ground, 0.0V)], device_families=[core_1v8], corners=[tt at 27C VPWR=1.8V VGND=0.0V], slew_ns=[0.05, 0.1], load_ff=[2.0, 10.0], timing max_delay_ns=1.0 max_transition_ns=1.0, budgets max_area_um2=15.0 max_leakage_nw=50.0).",
+  "created_at": 1796577091.9299917,
+  "status": "needs_information",
+  "mode": "live",
+  "iterations": [],
+  "verified": false,
+  "spec": {
+    "schema_version": "1.0",
+    "intent": "Design standard cell INVX2_5 in sky130A",
+    "pdk": "sky130A",
+    "top_cell": "INVX2_5",
+    "inputs": [
+      "A"
+    ],
+    "outputs": [
+      "Y"
+    ],
+    "rails": [
+      {
+        "name": "VPWR",
+        "domain": "core_1v8",
+        "kind": "power",
+        "voltage_v": 1.8,
+        "device_family": "core",
+        "ground": "VGND",
+        "off_voltage_v": null
+      },
+      {
+        "name": "VGND",
+        "domain": "core_1v8",
+        "kind": "ground",
+        "voltage_v": 0.0,
+        "device_family": "core",
+        "ground": null,
+        "off_voltage_v": null
+      }
+    ],
+    "device_families": [
+      "core_1v8"
+    ],
+    "vdd": 1.8,
+    "drive_strength": 2.5,
+    "track_height": 8.0,
+    "sequential": false,
+    "boolean_function": "!A",
+    "spice_subckt": null,
+    "rtl_verilog": null,
+    "state_contract": null,
+    "timing": {
+      "clock_pin": null,
+      "clock_period_ns": null,
+      "clock_edge": null,
+      "setup_ns": null,
+      "hold_ns": null,
+      "max_delay_ns": 1.0,
+      "max_transition_ns": 1.0
+    },
+    "budgets": {
+      "max_area_um2": 15.0,
+      "max_leakage_nw": 50.0,
+      "max_dynamic_power_uw": null
+    },
+    "corners": [
+      {
+        "process": "tt",
+        "temperature_c": 27.0,
+        "rail_voltages": {
+          "VPWR": 1.8,
+          "VGND": 0.0
+        }
+      }
+    ],
+    "slew_ns": [
+      0.05,
+      0.1
+    ],
+    "load_ff": [
+      2.0,
+      10.0
+    ],
+    "spatial_constraints": [],
+    "pnr_config": {
+      "benchmark_rtl": null,
+      "benchmark_top": null,
+      "sequential": null,
+      "clock_pin": null,
+      "clock_period_ns": null,
+      "max_delay_ns": null,
+      "utilization": null,
+      "core_width_um": null,
+      "core_height_um": null,
+      "utilization_sweep": []
+    },
+    "route": "cell"
+  },
+  "spec_hash": "379c6529eb137b465ae87cd4be3fdeb96cc08e77cbf4849afc8c39d56d925984",
+  "reasons": [
+    "device_families"
+  ],
+  "calls": 1,
+  "tokens": 7410,
+  "finished_at": 1796577095.6294293
+}

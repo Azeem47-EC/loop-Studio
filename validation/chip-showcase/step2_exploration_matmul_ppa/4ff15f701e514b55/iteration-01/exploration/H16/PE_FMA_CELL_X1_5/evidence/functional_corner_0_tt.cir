@@ -1,0 +1,122 @@
+* Independent verification testbench for PE_FMA_CELL_X1_5 (tt @ 25.0C)
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 25.0
+* NGSPICE file created from PE_FMA_CELL_X1_5.ext - technology: sky130A
+
+.subckt PE_FMA_CELL_X1_5 A W PIN Y VGND VPWR
+X0 Y a_619_58# a_1643_887# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X1 a_245_887# W a_245_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X2 a_895_58# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X3 a_245_887# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X4 a_619_58# a_245_887# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X5 a_245_58# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X6 a_1269_887# PIN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X7 VPWR W a_245_887# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X8 a_1171_58# a_619_58# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X9 a_619_58# a_245_887# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X10 a_895_58# PIN VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X11 Y a_895_58# a_1545_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X12 a_1643_887# a_895_58# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X13 Y a_245_887# a_1269_887# VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X14 Y PIN a_1171_58# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X15 a_1545_58# a_245_887# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+C0 Y a_895_58# 0.151496f
+C1 a_895_58# VPWR 0.197952f
+C2 Y a_1643_887# 0.00539f
+C3 VPWR a_1643_887# 0.011704f
+C4 PIN a_1545_58# 4.43e-19
+C5 Y VPWR 0.305935f
+C6 a_245_887# a_245_58# 0.008097f
+C7 A PIN 2e-19
+C8 PIN a_619_58# 0.199152f
+C9 a_895_58# a_1171_58# 0.001926f
+C10 W PIN 2.51e-19
+C11 PIN a_1269_887# 2.05e-19
+C12 VPWR a_245_58# 2.13e-20
+C13 Y a_1171_58# 0.002087f
+C14 VPWR a_1171_58# 2.95e-19
+C15 A a_619_58# 7.77e-19
+C16 A W 0.215697f
+C17 W a_619_58# 0.0041f
+C18 a_1269_887# a_619_58# 0.001046f
+C19 a_245_887# PIN 0.178348f
+C20 a_245_887# a_1545_58# 6.73e-19
+C21 PIN a_895_58# 0.409831f
+C22 a_895_58# a_1545_58# 0.001841f
+C23 A a_245_887# 0.064057f
+C24 PIN Y 0.088041f
+C25 Y a_1545_58# 0.009415f
+C26 PIN VPWR 0.052384f
+C27 VPWR a_1545_58# 2.1e-19
+C28 a_245_887# a_619_58# 0.765701f
+C29 A a_895_58# 2.39e-19
+C30 a_245_887# W 0.183239f
+C31 a_245_887# a_1269_887# 0.001475f
+C32 a_895_58# a_619_58# 0.227466f
+C33 A VPWR 0.020989f
+C34 W a_895_58# 3.04e-19
+C35 a_895_58# a_1269_887# 1.64e-19
+C36 a_619_58# a_1643_887# 0.002301f
+C37 Y a_619_58# 0.192495f
+C38 VPWR a_619_58# 0.337574f
+C39 PIN a_245_58# 5.07e-19
+C40 W Y 1.25e-19
+C41 Y a_1269_887# 0.006796f
+C42 W VPWR 0.018792f
+C43 VPWR a_1269_887# 0.011974f
+C44 PIN a_1171_58# 0.006322f
+C45 A a_245_58# 3.96e-19
+C46 a_619_58# a_245_58# 9.58e-19
+C47 a_245_887# a_895_58# 0.431727f
+C48 W a_245_58# 3.96e-19
+C49 a_619_58# a_1171_58# 0.001134f
+C50 a_245_887# Y 0.435517f
+C51 a_245_887# VPWR 0.461106f
+C52 a_895_58# a_1643_887# 2.58e-19
+C53 Y VGND 0.744417f
+C54 PIN VGND 0.852268f
+C55 W VGND 0.24294f
+C56 A VGND 0.309625f
+C57 VPWR VGND 4.5451f
+C58 a_1545_58# VGND 0.007523f
+C59 a_1171_58# VGND 0.00895f
+C60 a_245_58# VGND 0.009611f
+C61 a_1643_887# VGND 1.47e-19
+C62 a_1269_887# VGND 3.34e-19
+C63 a_619_58# VGND 0.725634f
+C64 a_895_58# VGND 0.68355f
+C65 a_245_887# VGND 1.12518f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.0n 0.0 4.0001n 0.0 4.05n 0.0 8.0n 0.0 8.0001n 0.0 8.05n 0.0 12.0n 0.0 12.0001n 0.0 12.05n 0.0 16.0n 0.0 16.0001n 0.0 16.05n 1.8 20.0n 1.8 20.0001n 1.8 20.05n 1.8 24.0n 1.8 24.0001n 1.8 24.05n 1.8 28.0n 1.8 28.0001n 1.8 28.05n 1.8 32.0n 1.8)
+V_W in_W rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.0n 0.0 4.0001n 0.0 4.05n 0.0 8.0n 0.0 8.0001n 0.0 8.05n 1.8 12.0n 1.8 12.0001n 1.8 12.05n 1.8 16.0n 1.8 16.0001n 1.8 16.05n 0.0 20.0n 0.0 20.0001n 0.0 20.05n 0.0 24.0n 0.0 24.0001n 0.0 24.05n 1.8 28.0n 1.8 28.0001n 1.8 28.05n 1.8 32.0n 1.8)
+V_PIN in_PIN rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.05n 0.0 4.0n 0.0 4.0001n 0.0 4.05n 1.8 8.0n 1.8 8.0001n 1.8 8.05n 0.0 12.0n 0.0 12.0001n 0.0 12.05n 1.8 16.0n 1.8 16.0001n 1.8 16.05n 0.0 20.0n 0.0 20.0001n 0.0 20.05n 1.8 24.0n 1.8 24.0001n 1.8 24.05n 0.0 28.0n 0.0 28.0001n 0.0 28.05n 1.8 32.0n 1.8)
+Xdut in_A in_W in_PIN out_Y rail_VGND rail_VPWR PE_FMA_CELL_X1_5
+Cload_Y out_Y rail_VGND 10.0f
+.control
+set filetype=ascii
+tran 0.0125n 33.0n
+meas tran chk_0 find v(out_Y) at=3.85n
+meas tran chk_1 find v(out_Y) at=7.85n
+meas tran chk_2 find v(out_Y) at=11.85n
+meas tran chk_3 find v(out_Y) at=15.85n
+meas tran chk_4 find v(out_Y) at=19.85n
+meas tran chk_5 find v(out_Y) at=23.85n
+meas tran chk_6 find v(out_Y) at=27.85n
+meas tran chk_7 find v(out_Y) at=31.85n
+meas tran ileak find i(V_VPWR) at=3.85n
+echo "LOOP_MEAS chk_0=$&chk_0"
+echo "LOOP_MEAS chk_1=$&chk_1"
+echo "LOOP_MEAS chk_2=$&chk_2"
+echo "LOOP_MEAS chk_3=$&chk_3"
+echo "LOOP_MEAS chk_4=$&chk_4"
+echo "LOOP_MEAS chk_5=$&chk_5"
+echo "LOOP_MEAS chk_6=$&chk_6"
+echo "LOOP_MEAS chk_7=$&chk_7"
+echo "LOOP_ILEAK=$&ileak"
+quit
+.endc
+.end

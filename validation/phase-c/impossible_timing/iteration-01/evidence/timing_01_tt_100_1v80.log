@@ -1,0 +1,46 @@
+OpenROAD 2.0-12381-g01bba3695 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING GRT-0026] Missing route to pin _14_/Y.
+[WARNING GRT-0026] Missing route to pin _20_/Y.
+[WARNING GRT-0026] Missing route to pin _17_/Y.
+Startpoint: B[0] (input port)
+Endpoint: Y[4] (output port)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 v input external delay
+   0.00    0.00 v B[0] (in)
+   0.21    0.21 ^ _18_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.14    0.35 v _22_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.35    0.70 v _24_/X (sky130_fd_sc_hd__maj3_1)
+   0.00    0.70 v Y[4] (out)
+           0.70   data arrival time
+
+   0.01    0.01   max_delay
+   0.00    0.01   output external delay
+           0.01   data required time
+---------------------------------------------------------
+           0.01   data required time
+          -0.70   data arrival time
+---------------------------------------------------------
+          -0.69   slack (VIOLATED)
+
+
+No paths found.
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Combinational        2.744645e-14 1.762529e-14 1.177399e-08 1.177404e-08 100.0%
+Clock                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                2.744645e-14 1.762529e-14 1.177399e-08 1.177404e-08 100.0%
+                             0.0%         0.0%       100.0%
+LOOP_WNS_MAX=-0.6920996194266387
+LOOP_WNS_MIN=1.0000000433293989e+39
+LOOP_CLOCKED=0

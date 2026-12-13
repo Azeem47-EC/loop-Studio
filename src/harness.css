@@ -1,0 +1,108 @@
+/* Spec harness: short prompt -> specificity interview -> detailed contract */
+.harness-backdrop{position:fixed;inset:0;z-index:85;display:flex;align-items:center;justify-content:center;padding:24px;background:#1f301f59;backdrop-filter:blur(6px)}
+.harness-modal{display:flex;flex-direction:column;width:min(1180px,100%);max-height:92vh;overflow:hidden;border:1px solid #dbe3d2;border-radius:16px;background:#fbfcf6;box-shadow:0 30px 100px #1e351b3d}
+.harness-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:22px 26px 16px;border-bottom:1px solid #e6ecdc;background:linear-gradient(135deg,#fcfdf8,#f2f7ec)}
+.harness-title{display:flex;gap:13px;min-width:0}
+.harness-mark{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border:1px solid #cfe0c3;border-radius:11px;background:#e8f2df;color:#527a3f;transform:rotate(-3deg);box-shadow:inset 0 0 0 1px #f4faee}
+.harness-title h2{font-size:24px;font-weight:500;letter-spacing:-.6px;color:#2c4634;margin-top:2px}
+.harness-title p{margin-top:6px;font:11px/1.5 'JetBrains Mono',Consolas,monospace;color:#7f8e76;max-width:520px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.harness-head-right{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.harness-ready{display:flex;flex-direction:column;gap:5px;font-size:9px;color:#738a68;font-weight:600;white-space:nowrap;text-align:right}
+.harness-ready.complete{color:#4d7b41}
+.harness-meter{display:block;width:96px;height:5px;border-radius:3px;background:#e0e8d8;overflow:hidden}
+.harness-meter i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#8fb374,#4f7c3d);transition:width .35s}
+
+.harness-pipeline{position:relative;display:flex;align-items:center;gap:0;padding:10px 30px;border-bottom:1px solid #e9eedf;background:#f7faf2;overflow:hidden}
+.harness-pipeline::before{content:'';position:absolute;left:44px;right:44px;top:50%;height:1px;background:#d5e0ce}
+.harness-pipe{position:relative;z-index:1;display:flex;align-items:center;gap:5px;padding:0 12px;background:#f7faf2;font:600 8px/1 'JetBrains Mono',Consolas,monospace;letter-spacing:.7px;text-transform:uppercase;color:#94a189;white-space:nowrap}
+.harness-pipe:first-child{padding-left:0}
+.harness-pipe i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;border:1px solid #c2cdbd;background:#fbfcf7;font-style:normal;font-size:8px;color:#8d9a83}
+.harness-pipe.done i{background:#e6f0de;border-color:#89ab75;color:#557d41}
+.harness-pipe.live{color:#3f6b34}
+.harness-pipe.live i{background:#2f593d;border-color:#2f593d;color:#f2f8ea;box-shadow:0 0 0 4px #2f593d1f}
+.harness-dot{position:absolute;top:50%;left:30px;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#6f9b55;box-shadow:0 0 0 4px #6f9b5526;animation:harness-run 7s ease-in-out infinite}
+@keyframes harness-run{0%,6%{left:30px;opacity:0}10%{opacity:1}38%{left:32%;opacity:1}46%,54%{opacity:0}58%{left:66%;opacity:1}78%{left:calc(100% - 40px);opacity:1}86%,100%{opacity:0}}
+
+.harness-body{display:grid;grid-template-columns:172px minmax(0,1fr) 302px;min-height:0;flex:1}
+.harness-steps{display:flex;flex-direction:column;gap:3px;padding:18px 12px;border-right:1px solid #e9eedf;background:#f8faf3;overflow:auto}
+.harness-step{display:flex;align-items:center;gap:8px;padding:10px 9px;border-radius:7px;text-align:left;color:#849177;font-size:10px;border:1px solid transparent}
+.harness-step span{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid #d4ddcd;background:#fbfcf7;color:#a8b3a0;flex-shrink:0}
+.harness-step b{font-weight:500;letter-spacing:.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.harness-step:hover{background:#eef3e7;color:#557046}
+.harness-step.visited span{border-color:#a5bf94;background:#eaf3e1;color:#5c8447}
+.harness-step.current{border-color:#cfe0c3;background:#edf5e5;color:#375b3d;box-shadow:0 2px 6px #3455220a}
+.harness-step.current span{border-color:#6f9659;background:#dfeecf;color:#456b33}
+.harness-gap{width:5px;height:5px;border-radius:50%;background:#d2aa63;box-shadow:0 0 0 2px #d2aa6322}
+
+.harness-main{min-width:0;overflow:auto;padding:20px 22px;scrollbar-width:thin;scrollbar-color:#d8e3cd transparent}
+.harness-routes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.harness-route{display:flex;flex-direction:column;gap:4px;align-items:flex-start;padding:10px;border:1px solid #dfe7d7;border-radius:8px;background:#fdfefb;text-align:left;min-width:0}
+.harness-route>span{font:700 7px/1 'JetBrains Mono',Consolas,monospace;letter-spacing:1px;color:#8ea081}
+.harness-route strong{font-size:10px;font-weight:600;color:#4e6742}
+.harness-route small{font-size:8px;line-height:1.45;color:#93a088;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.harness-route:hover{border-color:#b8cfaa;transform:translateY(-1px)}
+.harness-route.chosen{border-color:#7da26a;background:#f0f7e9;box-shadow:0 0 0 3px #9cbb8622}
+.harness-route.chosen strong{color:#335a2d}
+
+.harness-question-head{display:flex;flex-direction:column;gap:5px;margin-bottom:16px}
+.harness-kicker{font:700 7px/1 'JetBrains Mono',Consolas,monospace;letter-spacing:1.4px;color:#98a58b}
+.harness-question-head h3{font-size:18px;font-weight:500;letter-spacing:-.3px;color:#3c5834}
+.harness-question-head p{font-size:10px;line-height:1.65;color:#8d9a82;max-width:620px}
+.harness-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.harness-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.harness-field.wide{grid-column:1/-1}
+.harness-field>span{display:flex;align-items:center;gap:6px;font-size:9px;font-weight:600;letter-spacing:.2px;color:#6c8160}
+.harness-field>span em{font:italic 8px/1 Georgia,serif;color:#a2ad96;font-weight:400}
+.harness-field input,.harness-field textarea,.harness-field select{width:100%;border:1px solid #dbe4d2;border-radius:6px;background:#fffefb;padding:9px 10px;font-size:11px;line-height:1.5;color:#4b6540;outline:none;resize:vertical}
+.harness-field textarea{font-family:'JetBrains Mono',Consolas,monospace;font-size:10px;line-height:1.6;min-height:64px}
+.harness-field input:focus,.harness-field textarea:focus,.harness-field select:focus{border-color:#8daa75;box-shadow:0 0 0 3px #b6cb9e2e}
+.harness-field input::placeholder,.harness-field textarea::placeholder{color:#b8c2ae}
+.harness-hint{display:flex;gap:7px;align-items:flex-start;margin-top:14px;padding:9px 11px;border:1px dashed #d8e4cd;border-radius:7px;background:#f7faf2;font-size:9px;line-height:1.6;color:#94a186}
+.harness-hint svg{flex-shrink:0;margin-top:1px;color:#8fae78}
+
+.harness-review{display:flex;flex-direction:column;gap:12px}
+.harness-gaps{padding:11px 13px;border:1px solid #e6d8b5;border-radius:8px;background:#fbf7ea}
+.harness-gaps>strong{display:flex;align-items:center;gap:6px;font-size:10px;color:#8e7438;font-weight:600}
+.harness-gaps>div{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.harness-gaps button{display:flex;align-items:center;gap:4px;padding:4px 7px;border:1px solid #e5d6ad;border-radius:4px;background:#fffdf6;font-size:8px;color:#8a7444}
+.harness-gaps button:hover{border-color:#cdb47b;color:#6f5a2b}
+.harness-complete{display:flex;gap:9px;align-items:flex-start;padding:11px 13px;border:1px solid #cfe2c2;border-radius:8px;background:#f0f8e9;color:#5b844a}
+.harness-complete>div{display:flex;flex-direction:column;gap:3px}
+.harness-complete strong{font-size:10px}
+.harness-complete span{font-size:9px;line-height:1.55;color:#7f9a72}
+.harness-brief{max-height:300px;overflow:auto;margin:0;padding:13px 15px;border:1px solid #e2e9d8;border-radius:8px;background:#f6f9f0;font:9.5px/1.75 'JetBrains Mono',Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#60764f;scrollbar-width:thin;scrollbar-color:#d8e3cd transparent}
+.harness-review-actions{display:flex;gap:15px;flex-wrap:wrap}
+
+.harness-preview{display:flex;flex-direction:column;min-height:0;border-left:1px solid #e9eedf;background:#f7faf2}
+.harness-preview-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 10px;border-bottom:1px solid #e5ecdc;font:700 7px/1 'JetBrains Mono',Consolas,monospace;letter-spacing:1.2px;color:#92a086}
+.harness-preview-head b{padding:3px 5px;border:1px solid #d7e2cd;border-radius:3px;background:#fbfcf7;font-size:7px;color:#7c916e;letter-spacing:.6px}
+.harness-preview pre{flex:1;overflow:auto;margin:0;padding:14px;font:9px/1.75 'JetBrains Mono',Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#6a7d5a;scrollbar-width:thin;scrollbar-color:#d8e3cd transparent}
+
+.harness-foot{display:flex;align-items:center;gap:12px;padding:14px 22px;border-top:1px solid #e6ecdc;background:#f8faf3}
+.harness-foot-note{font-size:9px;color:#96a28b;margin-right:auto}
+.harness-foot-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.harness-foot-actions .text-button{font-size:10px}
+
+@media(max-width:1080px){
+  .harness-body{grid-template-columns:152px minmax(0,1fr)}
+  .harness-preview{display:none}
+  .harness-routes{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .harness-backdrop{padding:10px}
+  .harness-modal{max-height:96vh}
+  .harness-head{padding:16px}
+  .harness-title p{max-width:280px}
+  .harness-pipeline{padding:9px 14px;overflow:auto}
+  .harness-pipe{padding:0 7px;font-size:6.5px}
+  .harness-pipe:first-child{padding-left:0}
+  .harness-body{grid-template-columns:1fr}
+  .harness-steps{flex-direction:row;overflow:auto;padding:8px;border-right:0;border-bottom:1px solid #e9eedf}
+  .harness-step{padding:7px;min-width:max-content}
+  .harness-step b{font-size:8px}
+  .harness-main{padding:15px}
+  .harness-fields{grid-template-columns:1fr}
+  .harness-routes{grid-template-columns:1fr 1fr}
+  .harness-foot{padding:11px 15px;flex-wrap:wrap}
+  .harness-foot-note{width:100%}
+}

@@ -1,0 +1,25 @@
+
+Subcircuit summary:
+Circuit 1: MAJ3_X1_5                       |Circuit 2: MAJ3_X1_5                       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (6)                |sky130_fd_pr__pfet_01v8 (6)                
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MAJ3_X1_5                       |Circuit 2: MAJ3_X1_5                       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+C                                          |C                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MAJ3_X1_5 and MAJ3_X1_5 are equivalent.
+Circuits match uniquely.

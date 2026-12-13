@@ -1,0 +1,24 @@
+
+Subcircuit summary:
+Circuit 1: NAND2_X3_2                      |Circuit 2: NAND2_X3_2                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: NAND2_X3_2                      |Circuit 2: NAND2_X3_2                      
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |B **Mismatch**                             
+B                                          |A **Mismatch**                             
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NAND2_X3_2 and NAND2_X3_2 are equivalent.
+Circuits match uniquely.

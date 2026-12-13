@@ -1,0 +1,18 @@
+{
+  "pdk": "sky130A",
+  "snapshot": "a519523b0d9bc913a6f87a5eed083597ed9e2e93",
+  "pinned_files_validated": 323,
+  "capabilities": {
+    "status": "support_unavailable",
+    "image_id": "sha256:ab776c747b3a2f2e37d0a5d41bbdfa0733b1084621d23b0b48b578ad2f06ef6c",
+    "tools": {
+      "klayout": "available",
+      "magic": "available",
+      "netgen": "missing",
+      "ngspice": "available",
+      "yosys": "available",
+      "openroad": "available",
+      "charlib": "available"
+    }
+  }
+}

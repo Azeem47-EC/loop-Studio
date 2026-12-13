@@ -1,0 +1,54 @@
+* Independent verification testbench for LVLSHFT_L2H (tt @ 27.0C)
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27.0
+* NGSPICE file created from LVLSHFT_L2H.ext - technology: sky130A
+
+.subckt LVLSHFT_L2H VDDL VDDH VGND A Y
+X0 a_257_50# A VDDL VDDL sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X1 a_1085_40# Y VDDH VDDH sky130_fd_pr__pfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X2 a_1085_40# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.323 pd=2.31 as=0.323 ps=2.31 w=0.68 l=0.15
+X3 a_257_50# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X4 Y a_257_50# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.323 pd=2.31 as=0.323 ps=2.31 w=0.68 l=0.15
+X5 Y a_1085_40# VDDH VDDH sky130_fd_pr__pfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+C0 a_1085_40# Y 0.426188f
+C1 VDDL A 0.046307f
+C2 VDDH A 0.047612f
+C3 VDDL VDDH 0.020822f
+C4 a_257_50# A 0.383017f
+C5 VDDL a_257_50# 0.076312f
+C6 a_257_50# VDDH 0.044716f
+C7 a_1085_40# A 0.007086f
+C8 VDDL a_1085_40# 0.002512f
+C9 a_1085_40# VDDH 0.348494f
+C10 a_257_50# a_1085_40# 0.050408f
+C11 A Y 0.020996f
+C12 VDDL Y 0.003089f
+C13 VDDH Y 0.191329f
+C14 a_257_50# Y 0.170321f
+C15 Y VGND 0.566197f
+C16 A VGND 0.626089f
+C17 VDDH VGND 2.09322f
+C18 VDDL VGND 0.851698f
+C19 a_1085_40# VGND 0.462965f
+C20 a_257_50# VGND 0.919368f
+.ends
+
+
+V_VDDL rail_VDDL 0 DC 1.2
+V_VDDH rail_VDDH 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PWL(0.0n 0.0 0.0001n 0.0 0.1n 0.0 4.0n 0.0 4.0001n 0.0 4.1n 1.2 8.0n 1.2)
+Xdut rail_VDDL rail_VDDH rail_VGND in_A out_Y LVLSHFT_L2H
+Cload_Y out_Y rail_VGND 2.0f
+.control
+set filetype=ascii
+tran 0.02n 9.0n
+meas tran chk_0 find v(out_Y) at=3.9n
+meas tran chk_1 find v(out_Y) at=7.9n
+meas tran ileak find i(V_VDDL) at=3.9n
+echo "LOOP_MEAS chk_0=$&chk_0"
+echo "LOOP_MEAS chk_1=$&chk_1"
+echo "LOOP_ILEAK=$&ileak"
+quit
+.endc
+.end

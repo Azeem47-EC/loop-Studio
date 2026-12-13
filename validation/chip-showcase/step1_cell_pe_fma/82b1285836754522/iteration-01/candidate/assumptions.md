@@ -1,0 +1,1 @@
+1.5x drive 8T CMOS combinational FMA bit cell.

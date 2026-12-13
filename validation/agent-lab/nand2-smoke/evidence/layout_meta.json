@@ -1,0 +1,11 @@
+{
+  "top_cell": "NAND2_X3_2",
+  "x0_um": -0.446,
+  "y0_um": -0.496,
+  "x1_um": 3.2060000000000004,
+  "y1_um": 3.216,
+  "width_px": 960,
+  "height_px": 640,
+  "cell_width_um": 3.14,
+  "cell_height_um": 3.2
+}

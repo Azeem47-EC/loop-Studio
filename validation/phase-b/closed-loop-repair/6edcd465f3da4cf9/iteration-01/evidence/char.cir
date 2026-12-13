@@ -1,0 +1,68 @@
+* Characterization testbench for NAND2_X3_2
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27.0
+.param tr=0.05n cl=2.0f
+* NGSPICE file created from NAND2_X3_2.ext - technology: sky130A
+
+.subckt NAND2_X3_2 A B Y VGND VPWR
+X0 a_257_43# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1105 pd=0.99 as=0.30875 ps=2.25 w=0.65 l=0.15
+X1 VPWR B Y VPWR sky130_fd_pr__pfet_01v8 ad=0.4275 pd=2.75 as=0.153 ps=1.24 w=0.9 l=0.15
+X2 Y B a_257_43# VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.1105 ps=0.99 w=0.65 l=0.15
+X3 Y A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.153 pd=1.24 as=0.4275 ps=2.75 w=0.9 l=0.15
+C0 A VPWR 0.025086f
+C1 A Y 0.023518f
+C2 A a_257_43# 4.85e-19
+C3 A B 0.07405f
+C4 A m1_200_240# 0.003048f
+C5 VPWR Y 0.164114f
+C6 VPWR a_257_43# 3.81e-19
+C7 VPWR B 0.024346f
+C8 a_257_43# Y 0.012153f
+C9 B Y 0.035392f
+C10 a_257_43# B 4.85e-19
+C11 VPWR m1_200_240# 0.007002f
+C12 m1_200_240# Y 0.025746f
+C13 Y VGND 0.271653f
+C14 B VGND 0.141455f
+C15 A VGND 0.148634f
+C16 VPWR VGND 1.03732f
+C17 m1_200_240# VGND 0.011143f $ **FLOATING
+C18 a_257_43# VGND 0.010657f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PULSE(0.0 1.8 1n {tr} {tr} 3n 8n)
+V_B in_B rail_VGND DC 1.8
+Xdut in_A in_B out_Y rail_VGND rail_VPWR NAND2_X3_2
+Cload_Y out_Y rail_VGND {cl}
+Vac_A cap_in_A rail_VGND DC 0.9 AC 1
+Xcap_A cap_in_A rail_VGND cap_out_0_Y rail_VGND rail_VPWR NAND2_X3_2
+Vac_B cap_in_B rail_VGND DC 0.9 AC 1
+Xcap_B rail_VGND cap_in_B cap_out_1_Y rail_VGND rail_VPWR NAND2_X3_2
+.control
+set filetype=ascii
+foreach slew_val 0.05n 0.1n
+  foreach load_val 2.0f 10.0f
+    alterparam tr = $slew_val
+    alterparam cl = $load_val
+    reset
+    echo "CHAR_PT_START slew=$slew_val load=$load_val"
+    tran 0.005n 7n
+    meas tran tpd_lh trig v(in_A) val=0.9 fall=1 targ v(out_Y) val=0.9 rise=1
+    meas tran tpd_hl trig v(in_A) val=0.9 rise=1 targ v(out_Y) val=0.9 fall=1
+    meas tran rise_t trig v(out_Y) val=0.36 rise=1 targ v(out_Y) val=1.44 rise=1
+    meas tran fall_t trig v(out_Y) val=1.44 fall=1 targ v(out_Y) val=0.36 fall=1
+    meas tran idd_avg avg i(V_VPWR) from=0.5n to=6.5n
+    echo "CHAR_PT_END"
+  end
+end
+ac lin 1 1e8 1e8
+let cin_A = -imag(vac_a#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=A cap_f=$&cin_A"
+let cin_B = -imag(vac_b#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=B cap_f=$&cin_B"
+quit
+.endc
+.end

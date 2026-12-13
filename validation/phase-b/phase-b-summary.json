@@ -1,0 +1,133 @@
+{
+  "capabilities": {
+    "status": "available",
+    "image_id": "sha256:ab776c747b3a2f2e37d0a5d41bbdfa0733b1084621d23b0b48b578ad2f06ef6c",
+    "tools": {
+      "klayout": "available",
+      "magic": "available",
+      "netgen": "available",
+      "ngspice": "available",
+      "yosys": "available",
+      "openroad": "available",
+      "charlib": "available"
+    }
+  },
+  "designs": {
+    "design1_nand2_3p2x": {
+      "layout": {
+        "status": "passed",
+        "detail": ""
+      },
+      "drc": {
+        "status": "passed",
+        "detail": "DRC=0; LEF size=2.76x2.72um; extracted 4 devices"
+      },
+      "lvs": {
+        "status": "passed",
+        "detail": "Circuits match uniquely (4 devices, 6 nets, pins matched)"
+      },
+      "functional": {
+        "status": "passed",
+        "detail": "{\n  \"scenarios\": [\n    {\n      \"ok\": true,\n      \"checks_total\": 4,\n      \"checks_passed\": 4,\n      \"leakage_nw\": 0.0033,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt\"\n    }\n  ],\n  \"max_leakage_nw\": 0.0033,\n  \"leakage_over_budget\": false\n}"
+      },
+      "characterization": {
+        "status": "passed",
+        "detail": "{\n  \"worst_delay_ns\": 0.1024,\n  \"worst_transition_ns\": 0.10418,\n  \"worst_dynamic_power_uw\": 7.20356,\n  \"input_caps_ff\": {\n    \"A\": 2.2985,\n    \"B\": 1.8557\n  },\n  \"budget_errors\": [],\n  \"liberty_read_status\": \"passed\",\n  \"provenance\": {\n    \"ok\": true,\n    \"top_cell\": \"NAND2_X3_2\",\n    \"pdk\": \"sky130A\",\n    \"lef_area_um2\": 7.5072,\n    \"hashes\": {\n      \"spice\": \"455ed43d5c959d70586871e3a399f9fb4bb6"
+      }
+    },
+    "design2_maj3_1p5x": {
+      "layout": {
+        "status": "passed",
+        "detail": ""
+      },
+      "drc": {
+        "status": "passed",
+        "detail": "DRC=0; LEF size=9.2x2.72um; extracted 12 devices"
+      },
+      "lvs": {
+        "status": "passed",
+        "detail": "Circuits match uniquely (12 devices, 11 nets, pins matched)"
+      },
+      "functional": {
+        "status": "passed",
+        "detail": "{\n  \"scenarios\": [\n    {\n      \"ok\": true,\n      \"checks_total\": 8,\n      \"checks_passed\": 8,\n      \"leakage_nw\": 0.7037,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt\"\n    }\n  ],\n  \"max_leakage_nw\": 0.7037,\n  \"leakage_over_budget\": false\n}"
+      },
+      "characterization": {
+        "status": "passed",
+        "detail": "{\n  \"worst_delay_ns\": 0.24998,\n  \"worst_transition_ns\": 0.09522,\n  \"worst_dynamic_power_uw\": 11.46179,\n  \"input_caps_ff\": {\n    \"A\": 4.2494,\n    \"B\": 3.9531,\n    \"C\": 1.5031\n  },\n  \"budget_errors\": [],\n  \"liberty_read_status\": \"passed\",\n  \"provenance\": {\n    \"ok\": true,\n    \"top_cell\": \"MAJ3_X1_5\",\n    \"pdk\": \"sky130A\",\n    \"lef_area_um2\": 25.024,\n    \"hashes\": {\n      \"spice\": \"4b328920505eb3a057"
+      }
+    },
+    "design3_dlatchr_1x": {
+      "layout": {
+        "status": "passed",
+        "detail": ""
+      },
+      "drc": {
+        "status": "passed",
+        "detail": "DRC=0; LEF size=23.92x2.72um; extracted 16 devices"
+      },
+      "lvs": {
+        "status": "passed",
+        "detail": "Circuits match uniquely (16 devices, 13 nets, pins matched)"
+      },
+      "functional": {
+        "status": "passed",
+        "detail": "{\n  \"scenarios\": [\n    {\n      \"ok\": true,\n      \"checks_total\": 5,\n      \"checks_passed\": 5,\n      \"leakage_nw\": 1.4132,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt\"\n    }\n  ],\n  \"max_leakage_nw\": 1.4132,\n  \"leakage_over_budget\": false\n}"
+      },
+      "characterization": {
+        "status": "passed",
+        "detail": "{\n  \"worst_delay_ns\": 0.21272,\n  \"worst_transition_ns\": 0.09541,\n  \"worst_dynamic_power_uw\": 50.70704,\n  \"input_caps_ff\": {\n    \"D\": 1.7306,\n    \"EN\": 9.3748,\n    \"RESET\": 3.2084\n  },\n  \"budget_errors\": [],\n  \"liberty_read_status\": \"passed\",\n  \"provenance\": {\n    \"ok\": true,\n    \"top_cell\": \"DLATCHR_X1\",\n    \"pdk\": \"sky130A\",\n    \"lef_area_um2\": 65.0624,\n    \"hashes\": {\n      \"spice\": \"479097aaebe"
+      }
+    },
+    "design4_lvlshft_l2h": {
+      "layout": {
+        "status": "passed",
+        "detail": ""
+      },
+      "drc": {
+        "status": "passed",
+        "detail": "DRC=0; LEF size=10.58x2.72um; extracted 6 devices"
+      },
+      "lvs": {
+        "status": "passed",
+        "detail": "Circuits match uniquely (6 devices, 7 nets, pins matched)"
+      },
+      "functional": {
+        "status": "passed",
+        "detail": "{\n  \"scenarios\": [\n    {\n      \"ok\": true,\n      \"checks_total\": 2,\n      \"checks_passed\": 2,\n      \"leakage_nw\": 0.0015,\n      \"failures\": [],\n      \"scenario\": \"corner_0_tt\"\n    }\n  ],\n  \"max_leakage_nw\": 0.0015,\n  \"leakage_over_budget\": false\n}"
+      },
+      "characterization": {
+        "status": "passed",
+        "detail": "{\n  \"worst_delay_ns\": 0.42634,\n  \"worst_transition_ns\": 0.37982,\n  \"worst_dynamic_power_uw\": 1.36675,\n  \"input_caps_ff\": {\n    \"A\": 3.3868\n  },\n  \"budget_errors\": [],\n  \"liberty_read_status\": \"passed\",\n  \"provenance\": {\n    \"ok\": true,\n    \"top_cell\": \"LVLSHFT_L2H\",\n    \"pdk\": \"sky130A\",\n    \"lef_area_um2\": 28.7776,\n    \"hashes\": {\n      \"spice\": \"5f570a84cbe5693a81a2032ed45e3b4f55f98d6941f9c75709"
+      }
+    }
+  },
+  "negative_controls": {
+    "neg_layout_fail": {
+      "expected_failed_gate": "layout",
+      "observed_status": "failed"
+    },
+    "neg_drc_fail": {
+      "expected_failed_gate": "drc",
+      "observed_status": "failed"
+    },
+    "neg_lvs_pin_swap": {
+      "expected_failed_gate": "lvs",
+      "observed_status": "failed"
+    },
+    "neg_functional_mismatch": {
+      "expected_failed_gate": "functional",
+      "observed_status": "failed"
+    },
+    "neg_timing_budget_fail": {
+      "expected_failed_gate": "characterization",
+      "observed_status": "failed"
+    }
+  },
+  "closed_loop_repair": {
+    "id": "6edcd465f3da4cf9",
+    "status": "verified",
+    "verified": true,
+    "iterations": 2
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "route": "macro",
+  "kind": "synthesized_macro",
+  "top_cell": "RIPPLE4",
+  "pdk": "sky130A",
+  "library": "sky130_fd_sc_hd",
+  "views": [
+    "tt_25_1v80",
+    "tt_100_1v80"
+  ],
+  "profile_snapshot": "a519523b0d9bc913a6f87a5eed083597ed9e2e93",
+  "hashes": {
+    "candidate_rtl": "e4d8190d3edd6c6c3b70b345902338fa208bb573e6c22e10b923010aa1602925",
+    "reference_rtl": "6b67f55414ee208994b037c4c3874db6de9d860cb59a74f2c51fc37b4b4ecfc9",
+    "mapped_netlist": "a16533c96ef85680b2b04cbf54353e396a64d8607315cd52cbcfc664d09bd203",
+    "routed_def": "c887050e6c326a34bad5819a4ea303ce3cbdae9a20506ca0f0402c5a1bdd90d6",
+    "routed_db": "dec9b49d51e317ce6fa3f895c8618b2bf4c6fc6b41f521458db19b894ef47815",
+    "constraint": "f4e4f936b6cbb91d247731faa661f24a4caa7046f094278e848bb2b79285d61c"
+  }
+}

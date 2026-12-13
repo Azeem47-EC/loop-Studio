@@ -1,0 +1,21 @@
+* NGSPICE file created from DLATCHR_X1.ext - technology: sky130A
+
+.subckt DLATCHR_X1 D EN RESET Q VGND VPWR
+X0 a_1477_320# a_573_59# a_1477_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X1 Q a_1477_320# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X2 a_885_54# a_261_59# D VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X3 a_261_59# EN VGND VGND sky130_fd_pr__nfet_01v8 ad=0.21375 pd=1.85 as=0.21375 ps=1.85 w=0.45 l=0.15
+X4 a_885_54# EN D VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X5 a_885_54# EN a_1887_335# VPWR sky130_fd_pr__pfet_01v8 ad=0.26125 pd=2.05 as=0.26125 ps=2.05 w=0.55 l=0.15
+X6 a_1477_54# a_885_54# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X7 a_1887_335# a_1477_320# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.26125 pd=2.05 as=0.26125 ps=2.05 w=0.55 l=0.15
+X8 a_1477_320# a_885_54# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+X9 a_1887_62# a_1477_320# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X10 Q a_1477_320# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.45125 pd=2.85 as=0.45125 ps=2.85 w=0.95 l=0.15
+X11 a_573_59# RESET VGND VGND sky130_fd_pr__nfet_01v8 ad=0.21375 pd=1.85 as=0.21375 ps=1.85 w=0.45 l=0.15
+X12 VPWR a_573_59# a_1477_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X13 a_261_59# EN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X14 a_885_54# a_261_59# a_1887_62# VGND sky130_fd_pr__nfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X15 a_573_59# RESET VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+.ends
+

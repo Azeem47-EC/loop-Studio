@@ -1,0 +1,107 @@
+* Characterization testbench for MAJ3_X1_5
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27.0
+.param tr=0.05n cl=2.0f
+* NGSPICE file created from MAJ3_X1_5.ext - technology: sky130A
+
+.subckt MAJ3_X1_5 A B C Y VGND VPWR
+X0 a_359_54# C a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X1 a_359_54# B a_261_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X2 a_261_54# A VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X3 VPWR A a_546_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+X4 Y a_359_54# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X5 VGND A a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X6 Y a_359_54# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.45125 pd=2.85 as=0.45125 ps=2.85 w=0.95 l=0.15
+X7 a_359_54# C a_546_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X8 a_359_54# B a_261_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X9 a_546_54# B VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X10 a_546_320# B VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X11 a_261_320# A VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+C0 A a_261_54# 0.002133f
+C1 a_546_320# a_546_54# 0.053659f
+C2 VPWR a_546_54# 0.014944f
+C3 A a_546_54# 0.029853f
+C4 a_359_54# a_261_54# 0.002289f
+C5 a_359_54# a_546_54# 0.046551f
+C6 Y C 7.58e-20
+C7 B a_546_320# 0.080937f
+C8 B VPWR 0.063344f
+C9 a_546_54# a_261_54# 0.002227f
+C10 B A 0.373256f
+C11 B a_359_54# 0.106016f
+C12 B a_261_54# 0.001663f
+C13 B a_546_54# 0.113635f
+C14 Y VPWR 0.081607f
+C15 VPWR a_261_320# 0.011173f
+C16 Y A 1.7e-19
+C17 A a_261_320# 0.004689f
+C18 C a_546_320# 0.003984f
+C19 C VPWR 0.017061f
+C20 A C 3.27e-19
+C21 Y a_359_54# 0.064442f
+C22 a_359_54# a_261_320# 0.007726f
+C23 a_359_54# C 0.056688f
+C24 Y a_546_54# 0.001182f
+C25 C a_546_54# 0.003522f
+C26 VPWR a_546_320# 0.260161f
+C27 A a_546_320# 0.064957f
+C28 A VPWR 0.147664f
+C29 B a_261_320# 0.001051f
+C30 B C 0.02101f
+C31 a_359_54# a_546_320# 0.302364f
+C32 a_359_54# VPWR 0.622155f
+C33 a_359_54# A 0.09162f
+C34 VPWR a_261_54# 6.81e-19
+C35 Y VGND 0.134768f
+C36 C VGND 0.152403f
+C37 B VGND 0.390646f
+C38 A VGND 0.388764f
+C39 VPWR VGND 2.98336f
+C40 a_546_54# VGND 0.413694f
+C41 a_261_54# VGND 0.009627f
+C42 a_546_320# VGND 0.028692f
+C43 a_261_320# VGND 0.001188f
+C44 a_359_54# VGND 0.676651f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_A in_A rail_VGND PULSE(0.0 1.8 1n {tr} {tr} 3n 8n)
+V_B in_B rail_VGND DC 0.0
+V_C in_C rail_VGND DC 1.8
+Xdut in_A in_B in_C out_Y rail_VGND rail_VPWR MAJ3_X1_5
+Cload_Y out_Y rail_VGND {cl}
+Vac_A cap_in_A rail_VGND DC 0.9 AC 1
+Xcap_A cap_in_A rail_VGND rail_VGND cap_out_0_Y rail_VGND rail_VPWR MAJ3_X1_5
+Vac_B cap_in_B rail_VGND DC 0.9 AC 1
+Xcap_B rail_VGND cap_in_B rail_VGND cap_out_1_Y rail_VGND rail_VPWR MAJ3_X1_5
+Vac_C cap_in_C rail_VGND DC 0.9 AC 1
+Xcap_C rail_VGND rail_VGND cap_in_C cap_out_2_Y rail_VGND rail_VPWR MAJ3_X1_5
+.control
+set filetype=ascii
+foreach slew_val 0.05n 0.1n
+  foreach load_val 2.0f 10.0f
+    alterparam tr = $slew_val
+    alterparam cl = $load_val
+    reset
+    echo "CHAR_PT_START slew=$slew_val load=$load_val"
+    tran 0.005n 7n
+    meas tran tpd_lh trig v(in_A) val=0.9 rise=1 targ v(out_Y) val=0.9 rise=1
+    meas tran tpd_hl trig v(in_A) val=0.9 fall=1 targ v(out_Y) val=0.9 fall=1
+    meas tran rise_t trig v(out_Y) val=0.36 rise=1 targ v(out_Y) val=1.44 rise=1
+    meas tran fall_t trig v(out_Y) val=1.44 fall=1 targ v(out_Y) val=0.36 fall=1
+    meas tran idd_avg avg i(V_VPWR) from=0.5n to=6.5n
+    echo "CHAR_PT_END"
+  end
+end
+ac lin 1 1e8 1e8
+let cin_A = -imag(vac_a#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=A cap_f=$&cin_A"
+let cin_B = -imag(vac_b#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=B cap_f=$&cin_B"
+let cin_C = -imag(vac_c#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=C cap_f=$&cin_C"
+quit
+.endc
+.end

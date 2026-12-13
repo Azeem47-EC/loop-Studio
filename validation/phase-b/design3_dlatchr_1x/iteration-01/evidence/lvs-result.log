@@ -1,0 +1,25 @@
+
+Subcircuit summary:
+Circuit 1: DLATCHR_X1                      |Circuit 2: DLATCHR_X1                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (8)                |sky130_fd_pr__nfet_01v8 (8)                
+sky130_fd_pr__pfet_01v8 (8)                |sky130_fd_pr__pfet_01v8 (8)                
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: DLATCHR_X1                      |Circuit 2: DLATCHR_X1                      
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+RESET                                      |RESET                                      
+D                                          |D                                          
+Q                                          |Q                                          
+EN                                         |EN                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes DLATCHR_X1 and DLATCHR_X1 are equivalent.
+Circuits match uniquely.

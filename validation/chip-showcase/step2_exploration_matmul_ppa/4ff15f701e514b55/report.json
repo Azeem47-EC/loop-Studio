@@ -1,0 +1,10 @@
+{
+  "id": "4ff15f701e514b55",
+  "title": "Run a track-height exploration on sky130A comparing 8-track and 16-track heights",
+  "prompt": "Run a track-height exploration on sky130A comparing 8-track and 16-track heights against reviewed library sky130_fd_sc_hd. The top cell of the exploration spec is MATMUL_PPA_STUDY, with top-level inputs A, W, PIN and outputs POUT matching the attached MATMUL_2X2_ROW reference module. Generate one custom cell named PE_FMA_CELL_X1_5 (inputs A, W, PIN; output Y implementing (A & W) ^ PIN at 1.5x drive; non-sequential). Use core_1v8 devices with two core-domain rails: a 1.8 V power rail named VPWR (grounded to VGND, using device family core_1v8) and a 0.0 V ground rail named VGND. Verify at process corner tt at 25 C (VPWR = 1.8 V, VGND = 0.0 V) and tt at 100 C (VPWR = 1.8 V, VGND = 0.0 V), with 0.05 ns and 0.1 ns slews, 2 fF and 10 fF loads, 1.2 ns max delay, 1.0 ns max transition, 55 um^2 max cell area, and 50 nW max leakage. Place and route the attached MATMUL_2X2_ROW Verilog as the benchmark RTL (5 ns max delay, 60 x 60 um core, non-sequential, utilization sweep 0.25 and 0.45) using OpenROAD.",
+  "created_at": 1796751986.8268728,
+  "status": "running",
+  "mode": "live",
+  "iterations": [],
+  "verified": false
+}

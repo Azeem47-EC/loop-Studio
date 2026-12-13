@@ -1,0 +1,238 @@
+{
+  "library_generation": {
+    "status": "passed",
+    "structured": {
+      "heights": [
+        8,
+        16
+      ],
+      "cells": [
+        {
+          "height": 8,
+          "cell": "NAND2_X3_2",
+          "gates": {
+            "layout": "passed",
+            "drc": "passed",
+            "lvs": "passed",
+            "functional": "passed",
+            "characterization": "passed"
+          }
+        },
+        {
+          "height": 16,
+          "cell": "NAND2_X3_2",
+          "gates": {
+            "layout": "passed",
+            "drc": "passed",
+            "lvs": "passed",
+            "functional": "passed",
+            "characterization": "passed"
+          }
+        }
+      ]
+    },
+    "detail": "[{\"height\": 8, \"cell\": \"NAND2_X3_2\", \"gates\": {\"layout\": \"passed\", \"drc\": \"passed\", \"lvs\": \"passed\", \"functional\": \"passed\", \"characterization\": \"passed\"}}, {\"height\": 16, \"cell\": \"NAND2_X3_2\", \"gates\": {\"layout\": \"passed\", \"drc\": \"passed\", \"lvs\": \"passed\", \"functional\": \"passed\", \"characterization\": \"passed\"}}]"
+  },
+  "characterization": {
+    "status": "passed",
+    "structured": null,
+    "detail": "All extracted cells characterized"
+  },
+  "matched_ppa": {
+    "status": "passed",
+    "structured": {
+      "benchmark_top": "BENCH",
+      "results": [
+        {
+          "height": 8,
+          "utilization": 0.25,
+          "ok": true,
+          "cell_count": 1,
+          "cell_area_um2": 7.5072,
+          "clocked": false,
+          "route_drc": "",
+          "corners": [
+            {
+              "view": "tt_25_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.901897693167432,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.801795e-15,
+                "leakage_w": 3.3e-12,
+                "total_w": 3.301802e-12
+              },
+              "ok": true
+            },
+            {
+              "view": "tt_100_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.908981804443313,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.801795e-15,
+                "leakage_w": 9.8e-12,
+                "total_w": 9.801802e-12
+              },
+              "ok": true
+            }
+          ]
+        },
+        {
+          "height": 8,
+          "utilization": 0.45,
+          "ok": true,
+          "cell_count": 1,
+          "cell_area_um2": 7.5072,
+          "clocked": false,
+          "route_drc": "",
+          "corners": [
+            {
+              "view": "tt_25_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.9025167535434715,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.784382e-15,
+                "leakage_w": 3.3e-12,
+                "total_w": 3.301784e-12
+              },
+              "ok": true
+            },
+            {
+              "view": "tt_100_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.909556899986333,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.784382e-15,
+                "leakage_w": 9.8e-12,
+                "total_w": 9.801784e-12
+              },
+              "ok": true
+            }
+          ]
+        },
+        {
+          "height": 16,
+          "utilization": 0.25,
+          "ok": true,
+          "cell_count": 1,
+          "cell_area_um2": 15.0144,
+          "clocked": false,
+          "route_drc": "",
+          "corners": [
+            {
+              "view": "tt_25_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.906977185693355,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.62e-15,
+                "leakage_w": 3.3e-12,
+                "total_w": 3.30162e-12
+              },
+              "ok": true
+            },
+            {
+              "view": "tt_100_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.913697587896082,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.62e-15,
+                "leakage_w": 9.8e-12,
+                "total_w": 9.80162e-12
+              },
+              "ok": true
+            }
+          ]
+        },
+        {
+          "height": 16,
+          "utilization": 0.45,
+          "ok": true,
+          "cell_count": 1,
+          "cell_area_um2": 15.0144,
+          "clocked": false,
+          "route_drc": "",
+          "corners": [
+            {
+              "view": "tt_25_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.906977185693355,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.62e-15,
+                "leakage_w": 3.3e-12,
+                "total_w": 3.30162e-12
+              },
+              "ok": true
+            },
+            {
+              "view": "tt_100_1v80",
+              "timing": {
+                "ok": true,
+                "setup_slack_ns": 4.913697587896082,
+                "hold_slack_ns": null,
+                "clocked": false
+              },
+              "power": {
+                "ok": true,
+                "activity": "OpenSTA input activity 0.1",
+                "internal_w": 0.0,
+                "switching_w": 1.62e-15,
+                "leakage_w": 9.8e-12,
+                "total_w": 9.80162e-12
+              },
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    "detail": "[{\"height\": 8, \"utilization\": 0.25, \"ok\": true, \"cell_count\": 1, \"cell_area_um2\": 7.5072, \"clocked\": false, \"route_drc\": \"\", \"corners\": [{\"view\": \"tt_25_1v80\", \"timing\": {\"ok\": true, \"setup_slack_ns\": 4.901897693167432, \"hold_slack_ns\": null, \"clocked\": false}, \"power\": {\"ok\": true, \"activity\": \"OpenSTA input activity 0.1\", \"internal_w\": 0.0, \"switching_w\": 1.801795e-15, \"leakage_w\": 3.3e-12, \"total_w\": 3.301802e-12}, \"ok\": true}, {\"view\": \"tt_100_1v80\", \"timing\": {\"ok\": true, \"setup_slack_ns\": 4.908981804443313, \"hold_slack_ns\": null, \"clocked\": false}, \"power\": {\"ok\": true, \"activity\": \"OpenSTA input activity 0.1\", \"internal_w\": 0.0, \"switching_w\": 1.801795e-15, \"leakage_w\": 9.8e-12, \"total_w\": 9.801802e-12}, \"ok\": true}]}, {\"height\": 8, \"utilization\": 0.45, \"ok\": true, \"cell_count\": 1, \"cell_area_um2\": 7.5072, \"clocked\": false, \"route_drc\": \"\", \"corners\": [{\"view\": \"tt_25_1v80\", \"timing\": {\"ok\": true, \"setup_slack_ns\": 4.9025167535434715, \"hold_slack_ns\": null, \"clocked\": false}, \"p"
+  }
+}

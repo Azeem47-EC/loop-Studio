@@ -1,0 +1,128 @@
+* Characterization testbench for DLATCHR_X1
+.lib "/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27.0
+.param tr=0.05n cl=2.0f
+* NGSPICE file created from DLATCHR_X1.ext - technology: sky130A
+
+.subckt DLATCHR_X1 D EN RESET Q VGND VPWR
+X0 a_1477_320# a_573_59# a_1477_54# VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.085 ps=0.84 w=0.5 l=0.15
+X1 Q a_1477_320# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X2 a_885_54# a_261_59# D VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.3325 ps=2.35 w=0.7 l=0.15
+X3 a_261_59# EN VGND VGND sky130_fd_pr__nfet_01v8 ad=0.21375 pd=1.85 as=0.21375 ps=1.85 w=0.45 l=0.15
+X4 a_885_54# EN D VGND sky130_fd_pr__nfet_01v8 ad=0.2375 pd=1.95 as=0.2375 ps=1.95 w=0.5 l=0.15
+X5 a_885_54# EN a_1887_335# VPWR sky130_fd_pr__pfet_01v8 ad=0.26125 pd=2.05 as=0.26125 ps=2.05 w=0.55 l=0.15
+X6 a_1477_54# a_885_54# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.085 pd=0.84 as=0.2375 ps=1.95 w=0.5 l=0.15
+X7 a_1887_335# a_1477_320# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.26125 pd=2.05 as=0.26125 ps=2.05 w=0.55 l=0.15
+X8 a_1477_320# a_885_54# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.119 pd=1.04 as=0.3325 ps=2.35 w=0.7 l=0.15
+X9 a_1887_62# a_1477_320# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X10 Q a_1477_320# VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.45125 pd=2.85 as=0.45125 ps=2.85 w=0.95 l=0.15
+X11 a_573_59# RESET VGND VGND sky130_fd_pr__nfet_01v8 ad=0.21375 pd=1.85 as=0.21375 ps=1.85 w=0.45 l=0.15
+X12 VPWR a_573_59# a_1477_320# VPWR sky130_fd_pr__pfet_01v8 ad=0.3325 pd=2.35 as=0.119 ps=1.04 w=0.7 l=0.15
+X13 a_261_59# EN VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+X14 a_885_54# a_261_59# a_1887_62# VGND sky130_fd_pr__nfet_01v8 ad=0.1995 pd=1.79 as=0.1995 ps=1.79 w=0.42 l=0.15
+X15 a_573_59# RESET VPWR VPWR sky130_fd_pr__pfet_01v8 ad=0.30875 pd=2.25 as=0.30875 ps=2.25 w=0.65 l=0.15
+C0 Q VPWR 0.08905f
+C1 a_885_54# a_1887_335# 0.072473f
+C2 a_885_54# a_1477_54# 0.001009f
+C3 a_573_59# a_1477_54# 0.005365f
+C4 EN a_1887_335# 0.014443f
+C5 RESET D 0.00134f
+C6 D a_885_54# 0.19656f
+C7 a_261_59# a_1887_335# 0.003329f
+C8 a_261_59# a_1477_54# 0.001632f
+C9 D a_573_59# 0.138526f
+C10 EN D 0.146507f
+C11 VPWR a_1477_320# 0.447242f
+C12 D a_261_59# 0.014557f
+C13 a_1477_320# a_1887_335# 0.019408f
+C14 a_885_54# a_1887_62# 0.020706f
+C15 VPWR a_1887_335# 0.093898f
+C16 a_1477_320# a_1477_54# 0.005265f
+C17 VPWR a_1477_54# 1.94e-19
+C18 EN a_1887_62# 0.015449f
+C19 a_261_59# a_1887_62# 0.024768f
+C20 D a_1477_320# 6.58e-19
+C21 RESET a_885_54# 3.95e-19
+C22 D VPWR 0.241707f
+C23 RESET a_573_59# 0.047789f
+C24 a_573_59# a_885_54# 0.233322f
+C25 EN RESET 0.032292f
+C26 EN a_885_54# 0.517862f
+C27 RESET a_261_59# 0.01886f
+C28 EN a_573_59# 0.079321f
+C29 a_261_59# a_885_54# 0.376885f
+C30 a_261_59# a_573_59# 0.202042f
+C31 Q a_885_54# 0.010177f
+C32 D a_1887_335# 8.38e-20
+C33 EN a_261_59# 0.29482f
+C34 a_1477_320# a_1887_62# 0.016761f
+C35 EN Q 0.001756f
+C36 VPWR a_1887_62# 0.032357f
+C37 Q a_261_59# 0.001966f
+C38 RESET a_1477_320# 2.73e-19
+C39 a_885_54# a_1477_320# 0.520487f
+C40 RESET VPWR 0.021533f
+C41 VPWR a_885_54# 0.660974f
+C42 a_573_59# a_1477_320# 0.150102f
+C43 a_1887_335# a_1887_62# 0.019575f
+C44 VPWR a_573_59# 0.189249f
+C45 EN a_1477_320# 0.13955f
+C46 EN VPWR 0.795562f
+C47 a_261_59# a_1477_320# 0.119291f
+C48 a_261_59# VPWR 0.183033f
+C49 Q a_1477_320# 0.050355f
+C50 Q VGND 0.127366f
+C51 D VGND 0.056301f
+C52 RESET VGND 0.152254f
+C53 EN VGND 0.874959f
+C54 VPWR VGND 7.66241f
+C55 a_1887_62# VGND 0.254526f
+C56 a_1477_54# VGND 0.007943f
+C57 a_1887_335# VGND 0.012095f
+C58 a_1477_320# VGND 0.665599f
+C59 a_573_59# VGND 0.747146f
+C60 a_885_54# VGND 0.308304f
+C61 a_261_59# VGND 1.23169f
+.ends
+
+
+V_VPWR rail_VPWR 0 DC 1.8
+V_VGND rail_VGND 0 DC 0.0
+V_D in_D rail_VGND PULSE(0.0 1.8 1n {tr} {tr} 3n 8n)
+V_EN in_EN rail_VGND PULSE(1.8 0.0 3.5n {tr} {tr} 6n 14n)
+V_RESET in_RESET rail_VGND DC 0.0
+Xdut in_D in_EN in_RESET out_Q rail_VGND rail_VPWR DLATCHR_X1
+Cload_Q out_Q rail_VGND {cl}
+Vac_D cap_in_D rail_VGND DC 0.9 AC 1
+Xcap_D cap_in_D rail_VGND rail_VGND cap_out_0_Q rail_VGND rail_VPWR DLATCHR_X1
+Vac_EN cap_in_EN rail_VGND DC 0.9 AC 1
+Xcap_EN rail_VGND cap_in_EN rail_VGND cap_out_1_Q rail_VGND rail_VPWR DLATCHR_X1
+Vac_RESET cap_in_RESET rail_VGND DC 0.9 AC 1
+Xcap_RESET rail_VGND rail_VGND cap_in_RESET cap_out_2_Q rail_VGND rail_VPWR DLATCHR_X1
+.control
+set filetype=ascii
+foreach slew_val 0.05n 0.1n
+  foreach load_val 2.0f 10.0f
+    alterparam tr = $slew_val
+    alterparam cl = $load_val
+    reset
+    echo "CHAR_PT_START slew=$slew_val load=$load_val"
+    tran 0.005n 7n
+    meas tran tpd_lh trig v(in_D) val=0.9 rise=1 targ v(out_Q) val=0.9 rise=1
+    meas tran tpd_hl trig v(in_D) val=0.9 fall=1 targ v(out_Q) val=0.9 fall=1
+    meas tran rise_t trig v(out_Q) val=0.36 rise=1 targ v(out_Q) val=1.44 rise=1
+    meas tran fall_t trig v(out_Q) val=1.44 fall=1 targ v(out_Q) val=0.36 fall=1
+    meas tran idd_avg avg i(V_VPWR) from=0.5n to=6.5n
+    echo "CHAR_PT_END"
+  end
+end
+ac lin 1 1e8 1e8
+let cin_D = -imag(vac_d#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=D cap_f=$&cin_D"
+let cin_EN = -imag(vac_en#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=EN cap_f=$&cin_EN"
+let cin_RESET = -imag(vac_reset#branch) / (2 * 3.141592653589793 * 1e8)
+echo "CHAR_CIN pin=RESET cap_f=$&cin_RESET"
+quit
+.endc
+.end

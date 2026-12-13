@@ -1,0 +1,48 @@
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: * independent verification testbench for pe_fma_cell_x1_5 (tt @ 100.0c)
+
+Doing analysis at TEMP = 100.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail_vpwr                                  1.8
+rail_vgnd                                    0
+in_a                                         0
+in_w                                         0
+in_pin                                       0
+out_y                              6.02839e-05
+v_pin#branch                                 0
+v_w#branch                                   0
+v_a#branch                                   0
+v_vgnd#branch                      2.71002e-08
+v_vpwr#branch                     -2.71002e-08
+
+ Reference value :  0.00000e+00 Reference value :  2.08063e-08
+No. of Data Rows : 2762
+chk_0               =  6.028389e-05
+chk_1               =  1.799990e+00
+chk_2               =  8.855650e-05
+chk_3               =  1.799991e+00
+chk_4               =  8.852115e-05
+chk_5               =  1.799991e+00
+chk_6               =  1.799994e+00
+chk_7               =  8.791243e-05
+ileak               =  -2.710018e-08
+LOOP_MEAS chk_0=6.02839E-05
+LOOP_MEAS chk_1=1.79999
+LOOP_MEAS chk_2=8.85565E-05
+LOOP_MEAS chk_3=1.79999
+LOOP_MEAS chk_4=8.85211E-05
+LOOP_MEAS chk_5=1.79999
+LOOP_MEAS chk_6=1.79999
+LOOP_MEAS chk_7=8.79124E-05
+LOOP_ILEAK=-2.71002E-08
+ngspice-42 done

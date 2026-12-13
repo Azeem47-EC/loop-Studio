@@ -1,0 +1,137 @@
+{
+  "combinational_adder": {
+    "rtl_synthesis": {
+      "status": "passed",
+      "structured": {
+        "kind": "synthesized_macro",
+        "top_cell": "RIPPLE4",
+        "library": "sky130_fd_sc_hd"
+      }
+    },
+    "equivalence": {
+      "status": "passed",
+      "structured": null
+    },
+    "place_route": {
+      "status": "passed",
+      "structured": {
+        "ok": true,
+        "cell_count": 15,
+        "cell_area_um2": 105.1008,
+        "clocked": false,
+        "route_drc": ""
+      }
+    },
+    "timing": {
+      "status": "passed",
+      "structured": {
+        "corners": [
+          {
+            "ok": true,
+            "setup_slack_ns": 4.281834119574798,
+            "hold_slack_ns": null,
+            "clocked": false,
+            "view": "tt_25_1v80"
+          },
+          {
+            "ok": true,
+            "setup_slack_ns": 4.2979003794631385,
+            "hold_slack_ns": null,
+            "clocked": false,
+            "view": "tt_100_1v80"
+          }
+        ]
+      }
+    }
+  },
+  "clocked_counter": {
+    "rtl_synthesis": {
+      "status": "passed",
+      "structured": {
+        "kind": "synthesized_macro",
+        "top_cell": "COUNT4",
+        "library": "sky130_fd_sc_hd"
+      }
+    },
+    "equivalence": {
+      "status": "passed",
+      "structured": null
+    },
+    "place_route": {
+      "status": "passed",
+      "structured": {
+        "ok": true,
+        "cell_count": 16,
+        "cell_area_um2": 155.1488,
+        "clocked": true,
+        "route_drc": ""
+      }
+    },
+    "timing": {
+      "status": "passed",
+      "structured": {
+        "corners": [
+          {
+            "ok": true,
+            "setup_slack_ns": 9.261605078337894,
+            "hold_slack_ns": 0.19533432368930675,
+            "clocked": true,
+            "view": "tt_25_1v80"
+          },
+          {
+            "ok": true,
+            "setup_slack_ns": 9.261165430007708,
+            "hold_slack_ns": 0.19102592270915741,
+            "clocked": true,
+            "view": "tt_100_1v80"
+          }
+        ]
+      }
+    }
+  },
+  "impossible_timing": {
+    "rtl_synthesis": {
+      "status": "passed",
+      "structured": {
+        "kind": "synthesized_macro",
+        "top_cell": "RIPPLE4",
+        "library": "sky130_fd_sc_hd"
+      }
+    },
+    "equivalence": {
+      "status": "passed",
+      "structured": null
+    },
+    "place_route": {
+      "status": "passed",
+      "structured": {
+        "ok": true,
+        "cell_count": 15,
+        "cell_area_um2": 105.1008,
+        "clocked": false,
+        "route_drc": ""
+      }
+    },
+    "timing": {
+      "status": "failed",
+      "structured": {
+        "corners": [
+          {
+            "ok": false,
+            "setup_slack_ns": -0.708166156870743,
+            "hold_slack_ns": null,
+            "clocked": false,
+            "view": "tt_25_1v80"
+          },
+          {
+            "ok": false,
+            "setup_slack_ns": -0.6920996194266387,
+            "hold_slack_ns": null,
+            "clocked": false,
+            "view": "tt_100_1v80"
+          }
+        ]
+      }
+    }
+  }
+}
